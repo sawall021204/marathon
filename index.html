@@ -177,4 +177,9 @@ col={doc:id=>({set:async v=>{mine[id]=v;localStorage.setItem(KEY,JSON.stringify(
 say('Centang tersimpan otomatis di perangkat ini.');paint();
 $('copy').onclick=async()=>{const t='Progres latihan:\n'+all.filter(x=>on(x)||log[x.id]?.result).map(x=>x.id+' '+x.t+(x.k?' '+num(x.k)+' km':'')+(on(x)?' selesai':'')+(log[x.id]?.result?', hasil '+log[x.id].result:'')).join('\n');
  try{await navigator.clipboard.writeText(t);$('cmsg').textContent='Tersalin. Tempel ke chat coach.'}catch(e){$('cmsg').textContent=t}};
+// Link tetap satu: kalau ada versi baru, muat ulang sendiri
+const V='20261229102333';if(location.search)history.replaceState(null,'',location.pathname+location.hash);
+const fresh=async()=>{try{const r=await fetch('version.txt?'+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();
+ if(!/^\d{14}$/.test(v)||v<=V||sessionStorage.getItem('muat')===v)return;sessionStorage.setItem('muat',v);await fetch(location.pathname,{cache:'reload'});location.reload()}catch(e){}};
+fresh();document.addEventListener('visibilitychange',()=>document.hidden||fresh());
 }</script></body></html>
