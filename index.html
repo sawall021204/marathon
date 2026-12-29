@@ -51,7 +51,7 @@ small{display:block;font-size:15px;color:var(--dim);line-height:1.4}#today small
 .res{display:block;padding:0 8px 16px 120px;font-size:15px;color:var(--dim)}
 .res input{display:block;width:100%;max-width:240px;height:46px;margin-top:4px;padding:0 14px;font:17px Barlow,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--dim);border-radius:10px}
 .mv{margin:0 8px 14px 120px;border:0!important}.mv summary{padding:8px 0;min-height:44px;color:var(--st)}#days .mv ul{list-style:none;margin:0;padding:0}#days .mv li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;margin:0;padding:9px 0}.mv strong,.mv b{font-weight:600}.mv small{grid-column:1/-1}
-#copy{min-height:48px;margin-top:24px;padding:0 20px;border:0;border-radius:10px;background:var(--go);color:var(--tick);font:600 17px Barlow,sans-serif;cursor:pointer}#cmsg{margin:8px 0 0;color:var(--dim);font-size:15px}
+#copy{min-height:48px;margin-top:24px;padding:0 20px;border:0;border-radius:10px;background:var(--go);color:var(--tick);font:600 17px Barlow,sans-serif;cursor:pointer}#cal{padding-top:12px;border-top:1px solid var(--line)}#cmsg{margin:8px 0 0;color:var(--dim);font-size:15px}
 #msg{min-height:24px;margin-top:12px;color:var(--dim);font-size:15px}
 aside{display:grid;gap:20px}h3{font-size:26px;font-weight:600}
 .bars{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:3px;height:128px;margin-top:16px}
@@ -94,6 +94,7 @@ a{color:var(--go)}
 <details><summary>Kenapa delapan minggu pertama semuanya santai?</summary><ul><li>Ini fase aerobic base. Lari santai yang konsisten membangun endurance, dan memberi waktu bagi tendon dan tulang untuk kembali terbiasa setelah jeda.</li><li>Strides hanya 4 × 20 detik, supaya langkah tetap lincah tanpa membuat lelah.</li><li>Satu-satunya usaha keras adalah tes 10K pada 31 Januari, untuk menentukan pace latihan.</li></ul></details>
 <details><summary>Kalau malas, terlewat, puasa, atau nyeri?</summary><ul><li>Malas: potong easy run Jumat dulu, lalu Rabu. Pertahankan long run.</li><li>Terlewat: jangan digabung ke hari lain. Lanjutkan jadwal berikutnya.</li><li>Puasa: lari setelah berbuka, ganti interval atau tempo run dengan easy run bila lemas, dan boleh turunkan jarak 20–30%.</li><li>Long run: berhenti di 3,5 jam walaupun jaraknya belum tercapai.</li><li>Nyeri yang mengubah cara larimu: berhenti, dan periksakan kalau tidak membaik setelah beberapa hari.</li><li>Nyeri dada, pingsan, atau sesak yang tidak wajar: berhenti dan segera cari pertolongan medis.</li></ul></details>
 <details><summary>Apa setelah maraton?</summary><ul><li>14 Juni–11 Juli: pemulihan, minggu pertama tanpa lari.</li><li>Juli–Agustus: kembali ke 60–70 km per minggu, ditambah tanjakan.</li><li>September sampai lomba: persiapan 50K pertama, paling cepat Oktober–Desember 2027.</li></ul></details>
+<p id="cal"><a href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fsawall021204.github.io%2Fmarathon%2Fjadwal.ics">Tambahkan jadwal ke Google Calendar</a> supaya HP-mu memberi notifikasi. Buka dari laptop.</p>
 <button id="copy" type="button">Salin progres</button><p id="cmsg" role="status">Tempel ke chat coach supaya jadwalmu bisa disesuaikan.</p>
 </section></main>
 <script>{
@@ -178,7 +179,7 @@ say('Centang tersimpan otomatis di perangkat ini.');paint();
 $('copy').onclick=async()=>{const t='Progres latihan:\n'+all.filter(x=>on(x)||log[x.id]?.result).map(x=>x.id+' '+x.t+(x.k?' '+num(x.k)+' km':'')+(on(x)?' selesai':'')+(log[x.id]?.result?', hasil '+log[x.id].result:'')).join('\n');
  try{await navigator.clipboard.writeText(t);$('cmsg').textContent='Tersalin. Tempel ke chat coach.'}catch(e){$('cmsg').textContent=t}};
 // Link tetap satu: kalau ada versi baru, muat ulang sendiri
-const V='20261229102333';if(location.search)history.replaceState(null,'',location.pathname+location.hash);
+const V='20261229102451';if(location.search)history.replaceState(null,'',location.pathname+location.hash);
 const fresh=async()=>{try{const r=await fetch('version.txt?'+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();
  if(!/^\d{14}$/.test(v)||v<=V||sessionStorage.getItem('muat')===v)return;sessionStorage.setItem('muat',v);await fetch(location.pathname,{cache:'reload'});location.reload()}catch(e){}};
 fresh();document.addEventListener('visibilitychange',()=>document.hidden||fresh());
