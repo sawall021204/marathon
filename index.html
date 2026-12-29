@@ -111,7 +111,7 @@ return{d:j+1,st:1,c:'st',t:a?'ST A: kaki dan pinggul':'ST B: keseimbangan dan co
 [[h?'Goblet squat':'Squat',q('3 × 12','3 × 8'),'Paha depan dan bokong'],[h?'Bulgarian split squat':'Reverse lunge',q('2 × 10 per kaki','3 × 8 per kaki'),'Paha dan bokong, satu kaki'],[h?'Single-leg glute bridge':'Glute bridge',q('3 × 15','3 × 10 per kaki'),'Bokong dan paha belakang'],[h?'Single-leg calf raise':'Calf raise',q('3 × 15','3 × 12 per kaki'),'Betis dan tendon Achilles'],['Plank',q('3 × 30 detik','3 × 45 detik'),'Core']]:
 [[h?'Romanian deadlift':'Single-leg deadlift',q('2 × 8 per kaki','3 × 8'),'Paha belakang dan bokong'],['Step-up',q('2 × 10 per kaki','3 × 8 per kaki'),'Paha dan bokong, untuk tanjakan'],['Side plank',q('2 × 20 detik per sisi','3 × 30 detik per sisi'),'Core samping dan pinggul'],['Bent-knee calf raise',q('3 × 15','3 × 12 per kaki'),'Betis dalam, penahan benturan'],['Dead bug',q('2 × 10 per sisi','3 × 10 per sisi'),'Core dan kontrol panggul']]}};
 const EZ=n=>n<11?'6:45–7:30':'6:25–7:00';
-const W=[{n:0,days:[{d:1,c:'easy',t:'Easy run',s:'Lari santai, 60 menit di pace 6:44/km',k:8.9},{d:2,rest:1},{d:3,c:'easy',t:'Easy run',s:'Lari santai, masih bisa mengobrol',k:5,p:EZ(0)},{d:4,c:'easy',t:'Easy run',s:'Lari santai, masih bisa mengobrol',k:6,p:EZ(0)},{d:5,rest:1,s:'istirahat'},{d:6,rest:1,s:'istirahat'}]}];
+const W=[{n:0,days:[{d:1,c:'easy',t:'Easy run',s:'Lari santai, 60 menit di pace 6:44/km',k:8.9},{d:2,c:'easy',t:'Easy run',s:'Lari santai, masih bisa mengobrol',k:5,p:EZ(0)},{d:3,c:'easy',t:'Easy run',s:'Lari santai, masih bisa mengobrol',k:7,p:EZ(0)},{d:4,c:'easy',t:'Easy run',s:'Lari santai, masih bisa mengobrol',k:8,p:EZ(0)},{d:5,rest:1,s:'istirahat'},{d:6,rest:1,s:'istirahat'}]}];
 K.forEach((k,i)=>{const n=i+1,g=G.includes(n),days=[{d:0,rest:1}];
 k.forEach((x,j)=>{const o={d:j+1,k:x,c:'easy',t:'Easy run',s:'Lari santai, masih bisa mengobrol',p:EZ(n)},q=T[i];
 if(!x){days.push({d:j+1,rest:1});return}
@@ -179,7 +179,7 @@ say('Centang tersimpan otomatis di perangkat ini.');paint();
 $('copy').onclick=async()=>{const t='Progres latihan:\n'+all.filter(x=>on(x)||log[x.id]?.result).map(x=>x.id+' '+x.t+(x.k?' '+num(x.k)+' km':'')+(on(x)?' selesai':'')+(log[x.id]?.result?', hasil '+log[x.id].result:'')).join('\n');
  try{await navigator.clipboard.writeText(t);$('cmsg').textContent='Tersalin. Tempel ke chat coach.'}catch(e){$('cmsg').textContent=t}};
 // Link tetap satu: kalau ada versi baru, muat ulang sendiri
-const V='20261229102451';if(location.search)history.replaceState(null,'',location.pathname+location.hash);
+const V='20261229102852';if(location.search)history.replaceState(null,'',location.pathname+location.hash);
 const fresh=async()=>{try{const r=await fetch('version.txt?'+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();
  if(!/^\d{14}$/.test(v)||v<=V||sessionStorage.getItem('muat')===v)return;sessionStorage.setItem('muat',v);await fetch(location.pathname,{cache:'reload'});location.reload()}catch(e){}};
 fresh();document.addEventListener('visibilitychange',()=>document.hidden||fresh());
