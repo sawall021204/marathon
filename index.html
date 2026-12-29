@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><title>Checklist Latihan Maraton</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b110e);--ink:light-dark(#241512,#f8ece8);--dim:light-dark(#6d5a55,#bba39c);--line:light-dark(#eaddd9,#3d2923);--track:light-dark(#c23a22,#8f2917);--soft:light-dark(#fdf0ec,#2a1a15);--go:light-dark(#1746a2,#8db4ff);--tick:light-dark(#fff,#0f1c38)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+header,main{padding-inline:max(16px,calc(50vw - 360px))}
+header{background:var(--track);color:#fff;padding-block:24px 16px}
+h1,h2,h3,.km,.big{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0}
+h1{font-size:38px}
+header p{margin:6px 0 16px}
+.bars{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:3px;height:92px}
+.bars button{appearance:none;border:0;padding:0;background:none;cursor:pointer;display:flex;align-items:flex-end;border-bottom:4px solid transparent;padding-bottom:4px}
+.bars button[aria-current=true]{border-color:#fff}
+.bars i{display:block;width:100%;background:rgb(255 255 255/.36);border-radius:3px 3px 0 0;position:relative;overflow:hidden}
+.bars b{position:absolute;inset:auto 0 0;background:#fff}
+.cap{display:flex;justify-content:space-between;font-size:14px;margin-top:6px}
+main{padding-block:24px 56px}
+.top{display:flex;align-items:center;gap:8px}
+.top div{flex:1}h2{font-size:34px}
+.top p,.focus{margin:4px 0 0;color:var(--dim)}
+.focus{margin:12px 0 0;color:var(--ink)}
+.nav{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:22px;cursor:pointer}
+.nav:disabled{opacity:.3;cursor:default}
+#now{border:0;background:none;color:var(--go);font:600 16px Barlow,sans-serif;min-height:44px;padding:0;cursor:pointer;text-decoration:underline}
+#days{list-style:none;margin:16px 0 0;padding:0}
+#days li{border-top:1px solid var(--line)}
+#days li:last-child{border-bottom:1px solid var(--line)}
+#days li.today{background:var(--soft);margin-inline:-12px;padding-inline:12px}
+label.row,.row{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;min-height:64px}
+label.row{cursor:pointer}
+.row input{appearance:none;width:32px;height:32px;margin:0;border:2px solid var(--dim);border-radius:9px;display:grid;place-items:center;cursor:pointer}
+.row input:checked{background:var(--go);border-color:var(--go)}
+.row input:checked::after{content:"";width:9px;height:16px;border:solid var(--tick);border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
+.row input:disabled{opacity:.4;cursor:default}
+.row small{display:block;font-size:15px;color:var(--dim)}
+.row strong{font-weight:600}
+.done strong{text-decoration:line-through;text-decoration-thickness:1px;color:var(--dim)}
+.km{font-size:27px;font-weight:700;white-space:nowrap}.km span{font-size:16px;font-weight:600}
+.rest{color:var(--dim);min-height:0;padding:10px 0}
+.res{display:block;padding:0 0 14px 48px;font-size:15px;color:var(--dim)}
+.res input{display:block;width:100%;max-width:260px;height:44px;margin-top:4px;padding:0 12px;font:16px Barlow,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--dim);border-radius:8px}
+#copy{min-height:48px;margin-top:24px;padding:0 20px;border:0;border-radius:10px;background:var(--go);color:var(--tick);font:600 17px Barlow,sans-serif;cursor:pointer}#cmsg{margin:8px 0 0;color:var(--dim);font-size:15px}
+#msg{min-height:24px;margin:12px 0 0;color:var(--dim);font-size:15px}
+h3{font-size:26px;margin:32px 0 4px}
+.pr{padding:12px 0;border-top:1px solid var(--line)}.pr p{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin:0}.pr .km{font-size:24px}.pr i{display:block;height:10px;margin-top:8px;border-radius:5px;background:var(--line);overflow:hidden}.pr i b{display:block;height:100%;background:var(--go)}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{padding:14px 0;font-weight:600;cursor:pointer;min-height:48px}
+details ul{margin:0 0 16px;padding-left:20px}details li{margin-bottom:8px}
+table{border-collapse:collapse;width:100%;margin-bottom:12px;font-size:16px}td,th{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line)}
+a{color:var(--go)}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}header :focus-visible{outline-color:#fff}
+</style></head><body>
+<header><h1>Menuju maraton 13 Juni</h1><p id="sum">Target sub 4 jam</p>
+<div class="bars" id="bars"></div><div class="cap"><span>Des</span><span>Volume tiap minggu, ketuk untuk membuka</span><span>Lomba</span></div></header>
+<main>
+<div class="top"><button class="nav" id="prev" aria-label="Minggu sebelumnya">‹</button><div><h2 id="wk"></h2><p id="when"></p></div><button class="nav" id="next" aria-label="Minggu berikutnya">›</button></div>
+<p class="focus" id="focus"></p><button id="now" hidden>Kembali ke minggu ini</button>
+<ul id="days"></ul><p id="msg" role="status">Memuat centang…</p>
+<h3>Progres kamu</h3><div id="prog"></div>
+<h3>Panduan singkat</h3>
+<details><summary>Seberapa cepat saya harus lari?</summary>
+<table><tr><th>Jenis lari</th><th>Minggu 1–10</th><th>Minggu 11–22</th></tr><tr><td>Santai, long run</td><td>6:45–7:30</td><td>6:25–7:00</td></tr><tr><td>Tempo</td><td>5:45–5:55</td><td>5:20–5:30</td></tr><tr><td>Repetisi 1 km</td><td>–</td><td>5:05–5:15</td></tr><tr><td>Pace maraton</td><td>–</td><td>5:35–5:40</td></tr></table>
+<ul><li>Angka dalam menit per km. Pace disesuaikan setelah tes 31 Januari.</li><li>Saat santai, kamu harus masih bisa mengobrol dalam kalimat utuh.</li><li>Jarak Selasa sudah termasuk pemanasan dan pendinginan.</li></ul></details>
+<details><summary>Apa penentu target sub 4?</summary><ul><li>31 Januari, tes 10K: menentukan pace latihan awal.</li><li>4 April, tes 10K: target 53 menit atau lebih cepat.</li><li>25 April, tes half marathon: 1:55 atau lebih cepat berarti lanjut ke sub 4. Hasil 1:55–2:00 berarti target 4:00–4:10. Di atas 2:00, target sekitar 4:10 atau lebih.</li></ul></details>
+<details><summary>Kalau malas, terlewat, puasa, atau nyeri?</summary><ul><li>Malas: potong lari Jumat dulu, lalu Rabu. Pertahankan long run.</li><li>Terlewat: jangan digabung ke hari lain. Lanjutkan jadwal berikutnya.</li><li>Puasa: lari setelah berbuka, ganti sesi Selasa dengan lari santai bila lemas, dan boleh turunkan jarak 20–30%.</li><li>Long run: berhenti di 3,5 jam walaupun jaraknya belum tercapai.</li><li>Nyeri yang mengubah cara larimu: berhenti, dan periksakan kalau tidak membaik setelah beberapa hari.</li><li>Nyeri dada, pingsan, atau sesak yang tidak wajar: berhenti dan segera cari pertolongan medis.</li></ul></details>
+<details><summary>Apa setelah maraton?</summary><ul><li>14 Juni–11 Juli: pemulihan, minggu pertama tanpa lari.</li><li>Juli–Agustus: kembali ke 60–70 km per minggu, ditambah tanjakan.</li><li>September sampai lomba: persiapan 50K pertama, paling cepat Oktober–Desember 2027.</li></ul></details>
+<button id="copy" type="button">Salin progres</button><p id="cmsg" role="status">Tempel ke chat coach supaya jadwalmu bisa disesuaikan.</p>
+</main>
+<script>{
+const $=i=>document.getElementById(i),D=['Senin','Selasa','Rabu','Kamis','Jumat','Sabtu','Minggu'],M=['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+// Jarak Sel, Rab, Kam, Jum, Sab, Min untuk minggu 1-23; 0 = istirahat
+const K=[[6,5,6,0,5,10],[7,5,7,0,6,12],[7,6,7,5,5,13],[6,5,6,0,4,14],[8,7,8,5,6,14],[8,7,9,5,6,16],[9,8,9,5,7,17],[7,6,7,5,5,13],[10,8,10,5,8,19],[8,7,8,5,6,16],[10,8,12,6,8,21],[11,9,13,6,8,23],[9,8,9,6,6,18],[12,10,13,6,12,25],[12,10,15,6,8,28],[10,8,9,6,6,21.1],[10,10,14,6,16,26],[13,10,16,8,8,30],[10,8,10,6,7,20],[13,10,14,6,14,32],[11,9,11,6,6,22],[9,7,9,5,5,14],[7,5,5,0,3,42.2]];
+const T=['','','6 × 1 menit cepat, jeda 2 menit jog','','8 × 1 menit cepat, jeda 1–2 menit jog','10 × 1 menit cepat, jeda 1–2 menit jog','3 × 8 menit tempo, jeda 2 menit jog','2 × 8 menit tempo, jeda 2 menit jog','3 × 8 menit tempo, jeda 2 menit jog','2 × 8 menit tempo, jeda 2 menit jog','3 × 10 menit tempo, jeda 2 menit jog','3 × 12 menit tempo, jeda 2 menit jog','2 × 10 menit tempo, jeda 2 menit jog','2 × 15 menit tempo, jeda 3 menit jog','2 × 20 menit tempo, jeda 3 menit jog','2 × 10 menit tempo, jeda 2 menit jog','','5 × 1 km pace 10K, jeda 2–3 menit jog','3 × 1 km pace 10K, jeda 2–3 menit jog','5 × 1 km pace 10K, jeda 2–3 menit jog','3 × 2 km pace maraton','3 × 2 km pace maraton','3 × 1 km pace maraton'];
+const L={12:'6 km terakhir di pace maraton',15:'10 km terakhir di pace maraton',18:'14 km terakhir di pace maraton'},G=[14,17,20],R=[4,8,10,13,16,19];
+const phase=n=>n<6?'Kembali bertahap setelah jeda. Hampir semua lari santai.':n<11?'Mulai tempo ringan, volume tetap terkendali.':n<17?'Membangun daya tahan. Long run makin jauh.':n<21?'Fase puncak. Tidur dan makan cukup.':n<23?'Taper. Jarak turun supaya kaki segar.':'Minggu lomba. Simpan tenaga.';
+const day=(w,d)=>new Date(2026,11,28+w*7+d),key=t=>t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0'),nice=t=>t.getDate()+' '+M[t.getMonth()],num=x=>String(x).replace('.',',');
+const W=[{n:0,days:[{d:1,t:'Lari santai',s:'60 menit, pace 6:44/km',k:8.9},{d:2,rest:1},{d:3,t:'Lari santai',s:'Pelan, bisa sambil mengobrol',k:5},{d:4,t:'Lari santai',s:'Pelan, bisa sambil mengobrol',k:6},{d:5,rest:1,s:'istirahat'},{d:6,rest:1,s:'istirahat'}]}];
+K.forEach((k,i)=>{const n=i+1,st=n<22?'. Lanjut 20 menit latihan kekuatan':'',g=G.includes(n);
+W.push({n,days:[{d:0,rest:1},...k.map((x,j)=>{const o={d:j+1,k:x};if(!x)return{d:j+1,rest:1};
+if(j==0)o.t=T[i]?'Sesi cepat':'Lari santai',o.s=T[i]||(n<3?'Tutup dengan 4 × 20 detik lari cepat yang ringan':n==4?'Pelan, simpan tenaga untuk tes hari Minggu':'Pemulihan dari tes half marathon');
+else if(j==1||j==3)o.t='Lari santai',o.s='Pelan, bisa sambil mengobrol'+st;
+else if(j==2)o.t=n<23?'Lari sedang':'Lari santai',o.s='Pace santai'+(n<23?', sedikit lebih jauh':'');
+else if(j==4)o.t=g?'Long run ganda, hari 1':'Lari santai',o.s=g?'Pace santai, besok lari jauh lagi':n==23?'Pelan saja, siapkan perlengkapan':'Pelan, simpan tenaga untuk besok';
+else if(n==23)o.t='Full marathon',o.s='5 km pertama di 5:45–5:50, lalu 5:35–5:40',o.r=1;
+else if(n==4)o.t='Tes 10K',o.s='Pemanasan 2 km, 10 km secepat yang bisa dijaga rata, pendinginan 2 km. Lewati kalau ada nyeri',o.r=1;
+else if(n==13)o.t='Tes 10K',o.s='Pemanasan 4 km, tes 10 km, pendinginan 4 km',o.r=1;
+else if(n==16)o.t='Tes half marathon',o.s='Target 1:55 atau lebih cepat',o.r=1;
+else o.t=g?'Long run ganda, hari 2':'Long run',o.s=L[n]?'Mulai santai, '+L[n]:g?'Santai penuh. Potong ke 16–18 km kalau kaki sangat berat':'Santai penuh'+(x>=20?', latih makan dan minum':'');
+return o})]})});
+W.forEach((w,i)=>{w.days.forEach(x=>{x.date=day(i,x.d);x.id=key(x.date)});w.runs=w.days.filter(x=>!x.rest);w.km=Math.round(w.runs.reduce((a,x)=>a+(x.k||0),0)*10)/10});
+const today=()=>key(new Date()),cur=()=>{const t=today();const i=W.findIndex(w=>t<=w.days.at(-1).id);return i<0?23:i};
+let log={},col=null,ready=false,at=cur(),busy={};
+const all=W.flatMap(w=>w.runs),on=x=>!!log[x.id]?.done;
+$('bars').innerHTML=W.map((w,i)=>`<button data-i="${i}" aria-label="${i?'Minggu '+i:'Pemanasan'}"><i style="height:${Math.max(16,w.km/89*100)}%"><b></b></i></button>`).join('');
+function paint(){ // perbarui centang tanpa membangun ulang daftar
+ const n=all.filter(on).length,km=Math.round(all.reduce((a,x)=>a+(on(x)?x.k||0:0),0)*10)/10,d=new Date(),left=Math.round((new Date(2027,5,13)-new Date(d.getFullYear(),d.getMonth(),d.getDate()))/864e5);
+ $('sum').textContent=(left>0?left+' hari lagi. ':left==0?'Hari ini lomba. ':'')+'Target sub 4 jam. '+(ready?n+' dari '+all.length+' latihan selesai'+'.':'');
+ const wd=W[at].runs.reduce((a,x)=>a+(on(x)?x.k||0:0),0),tot=Math.round(all.reduce((a,x)=>a+(x.k||0),0)),far=Math.max(21,...all.filter(x=>on(x)&&x.k<=32).map(x=>x.k)),pc=(a,b)=>Math.min(100,a/b*100);
+ const row=(t,v,p)=>`<div class="pr"><p><span>${t}</span><span class="km">${v}</span></p>${p==null?'':`<i><b style="width:${p}%"></b></i>`}</div>`;
+ $('prog').innerHTML=!ready?'':row('Jarak total sampai lomba',num(km)+' / '+tot+' <span>km</span>',pc(km,tot))+row(at?'Jarak Minggu '+at:'Jarak minggu pemanasan',num(Math.round(wd*10)/10)+' / '+num(W[at].km)+' <span>km</span>',pc(wd,W[at].km))+row('Lari terjauh, menuju 32 km',num(far)+' <span>km</span>',pc(far,32))+['Tes 10K, 31 Januari','Tes 10K, 4 April','Tes half marathon, 25 April','Full marathon, 13 Juni'].map((t,i)=>row(t,`<span id="h${i}"></span>`)).join('');
+ if(ready)['2027-01-31','2027-04-04','2027-04-25','2027-06-13'].forEach((d,i)=>$('h'+i).textContent=log[d]?.result||['Titik awal','Target 53:00','Target 1:55:00','Target di bawah 4:00:00'][i]);
+ [...$('bars').children].forEach((b,i)=>{b.setAttribute('aria-current',i==at);b.querySelector('b').style.height=W[i].runs.filter(on).length/W[i].runs.length*100+'%'});
+ W[at].runs.forEach(x=>{const c=$('c'+x.id),r=$('r'+x.id);if(!c)return;c.checked=on(x);c.disabled=!ready;c.closest('li').classList.toggle('done',on(x));if(r){r.disabled=!ready;if(document.activeElement!=r)r.value=log[x.id]?.result||''}});
+}
+function show(){const w=W[at],n=w.n,t=today();
+ $('wk').textContent=n?'Minggu '+n+' dari 23':'Minggu pemanasan';
+ $('when').textContent=nice(w.days[0].date)+' – '+nice(w.days.at(-1).date)+(n?', '+num(w.km)+' km':'');
+ $('focus').textContent=!n?'Kembali berlari pelan-pelan setelah jeda. Tidak ada sesi keras.':R.includes(n)?'Minggu pemulihan. Jarak sengaja turun supaya tubuh menguat.':G.includes(n)?'Long run ganda. Latihan lari dengan kaki lelah, bekal untuk ultra.':phase(n);
+ $('prev').disabled=!at;$('next').disabled=at==23;$('now').hidden=at==cur();
+ $('days').innerHTML=w.days.map(x=>{const h=x.id==t,wd=D[x.d]+', '+nice(x.date)+(h?' (hari ini)':'');
+ return x.rest?`<li class="${h?'today':''}"><div class="row rest"><span></span><span>${wd}: ${x.s||'istirahat'}</span></div></li>`:
+ `<li class="${h?'today':''}"><label class="row" for="c${x.id}"><input type="checkbox" id="c${x.id}" data-id="${x.id}"><span><small>${wd}</small><strong>${x.t}</strong><small>${x.s}</small></span>${x.k?`<span class="km">${num(x.k)} <span>km</span></span>`:''}</label>${x.r?`<label class="res" for="r${x.id}">Hasil waktu<input id="r${x.id}" data-res="${x.id}" maxlength="40" placeholder="mis. 54:30" autocomplete="off"></label>`:''}</li>`}).join('');paint()}
+const go=i=>{document.activeElement?.blur?.();at=Math.max(0,Math.min(23,i));show()};
+const say=s=>$('msg').textContent=s;
+async function save(id,patch){const old=log[id]||{};log={...log,[id]:{...old,...patch}};paint();
+ if(busy[id]){busy[id]=2;return}
+ do{busy[id]=1;const v={done:!!log[id].done,result:log[id].result||''};
+  try{await col.doc(id).set(v);say('Tersimpan.')}catch(e){busy[id]=0;log={...log,[id]:old};paint();say('Gagal menyimpan. Coba centang lagi.');return}
+ }while(busy[id]==2);busy[id]=0}
+$('days').addEventListener('change',e=>{const c=e.target;if(c.dataset.id)save(c.dataset.id,{done:c.checked});else if(c.dataset.res)save(c.dataset.res,{result:c.value.trim()})});
+$('bars').addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)});
+$('prev').onclick=()=>go(at-1);$('next').onclick=()=>go(at+1);$('now').onclick=()=>go(cur());
+show();
+// Catatan yang sudah masuk ke coach; centang di perangkat ini menimpanya
+const BASE={'2026-12-29':{done:true,result:''}},KEY='latihan-maraton-v1';
+let mine={};try{mine=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+log={...BASE,...mine};ready=true;
+col={doc:id=>({set:async v=>{mine[id]=v;localStorage.setItem(KEY,JSON.stringify(mine))}})};
+say('Centang tersimpan otomatis di perangkat ini.');paint();
+$('copy').onclick=async()=>{const t='Progres latihan:\n'+all.filter(x=>on(x)||log[x.id]?.result).map(x=>x.id+' '+x.t+(x.k?' '+num(x.k)+' km':'')+(on(x)?' selesai':'')+(log[x.id]?.result?', hasil '+log[x.id].result:'')).join('\n');
+ try{await navigator.clipboard.writeText(t);$('cmsg').textContent='Tersalin. Tempel ke chat coach.'}catch(e){$('cmsg').textContent=t}};
+}</script></body></html>
