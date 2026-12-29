@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f3f4f6,#0e1118);--card:light-dark(#fcfcfd,#191d27);--ink:light-dark(#12151d,#f8fafc);--dim:light-dark(#525a69,#aab3c2);--line:light-dark(#dfe2e8,#2d3341);--brand:#f97316;--onb:#160a02;--go:light-dark(#04724f,#34d399);--tick:light-dark(#fff,#04261a);
+:root{color-scheme:light dark;--bg:light-dark(#f3f4f6,#0e1118);--card:light-dark(#fcfcfd,#191d27);--ink:light-dark(#12151d,#f8fafc);--dim:light-dark(#525a69,#aab3c2);--line:light-dark(#dfe2e8,#2d3341);--brand:#1d4ed8;--onb:#fff;--deep:#0b1f5e;--go:light-dark(#1d4ed8,#7fabff);--tick:light-dark(#fff,#0b1533);--now:light-dark(#8dbdff,#3f5f9f);
 --easy:light-dark(#04724f,#4ade9f);--interval:light-dark(#b3261e,#ff9a8f);--tempo:light-dark(#a84300,#ffa35c);--long:light-dark(#4338ca,#a5a8ff);--st:light-dark(#0b6382,#67d3f5);--race:light-dark(#8a1a62,#f79bd3);--rest:var(--dim)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -16,8 +16,8 @@ header{background:var(--brand);color:var(--onb)}
 header .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center;padding-block:32px}
 h1{font-size:clamp(40px,5.6vw,64px);font-weight:700}
 #sum{margin-top:8px;font-weight:500}
-#today{margin-top:24px;background:var(--onb);color:#fff;border-radius:16px;padding:16px 18px;display:flex;gap:16px;align-items:center}
-#today svg{width:36px;height:36px;color:var(--brand);flex:none}#today small{display:block;font-size:15px}#today b{display:block;font-size:27px;font-weight:600}
+#today{margin-top:24px;background:var(--deep);color:#fff;border-radius:16px;padding:16px 18px;display:flex;gap:16px;align-items:center}
+#today svg{width:36px;height:36px;color:#9cc7ff;flex:none}#today small{display:block;font-size:15px}#today b{display:block;font-size:27px;font-weight:600}
 .track{position:relative}.track svg{display:block;width:100%;height:auto}
 .track div{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
 #left{font-size:clamp(64px,9vw,104px);font-weight:700;line-height:.9}.track span{font-weight:500}
@@ -34,12 +34,12 @@ main{padding-block:20px 56px}
 .easy{--c:var(--easy)}.interval{--c:var(--interval)}.tempo{--c:var(--tempo)}.long{--c:var(--long)}.st{--c:var(--st)}.race{--c:var(--race)}.rest{--c:var(--rest)}
 .row{display:grid;grid-template-columns:40px 44px minmax(0,1fr) auto 36px;gap:14px;align-items:center;padding:14px 8px;border-radius:12px;transition:background .18s}
 label.row{cursor:pointer}label.row:hover{background:var(--bg)}
-.today .row{background:light-dark(#fff0e4,#2b2019)}
+.today .row{background:light-dark(#e8f0ff,#1c2740)}
 .date{text-align:center;color:var(--dim);font-size:15px;line-height:1.1}.date b{display:block;font-size:26px;font-weight:600;color:var(--ink)}
 .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:var(--c);background:color-mix(in srgb,var(--c) 13%,transparent)}.ic svg{width:24px;height:24px}
 .row strong{font-size:18px;font-weight:600}
 em{font-style:normal;font-size:14px;font-weight:600;background:var(--brand);color:var(--onb);border-radius:6px;padding:2px 7px;margin-left:8px;white-space:nowrap}
-small{display:block;font-size:15px;color:var(--dim);line-height:1.4}#today small{color:#e8dcd3}
+small{display:block;font-size:15px;color:var(--dim);line-height:1.4}#today small{color:#d3e2ff}
 .pace{color:var(--c);font-weight:600}
 .km{font-size:32px;font-weight:700;white-space:nowrap;text-align:right}.km i{font:500 15px Barlow,sans-serif;margin-left:3px;color:var(--dim)}
 .row input{appearance:none;width:34px;height:34px;margin:0;border:2px solid var(--dim);border-radius:10px;display:grid;place-items:center;cursor:pointer;transition:background .18s}
@@ -57,7 +57,7 @@ aside{display:grid;gap:20px}h3{font-size:26px;font-weight:600}
 .bars{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:3px;height:128px;margin-top:16px}
 .bars button{appearance:none;border:0;padding:0;background:none;cursor:pointer;display:flex;align-items:flex-end}
 .bars i{display:block;width:100%;background:light-dark(#cfd4dd,#3b4356);border-radius:4px;position:relative;overflow:hidden}.bars button:hover i{background:var(--dim)}
-.bars button[aria-current=true] i{background:var(--brand)}
+.bars button[aria-current=true] i{background:var(--now)}
 .bars b{position:absolute;inset:auto 0 0;background:var(--go)}
 .cap{display:flex;justify-content:space-between;font-size:15px;color:var(--dim);margin-top:8px}
 .pr{padding:12px 0;border-bottom:1px solid var(--line)}.pr:last-child{border:0;padding-bottom:0}
@@ -77,7 +77,7 @@ a{color:var(--go)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <header><div class="in"><div><h1>Menuju maraton 13&nbsp;Juni</h1><p id="sum">Target sub 4 jam</p><div id="today"></div></div>
-<div class="track"><svg viewBox="0 0 480 260" aria-hidden="true"><rect x="31" y="31" width="418" height="198" rx="99" stroke="#160a02" stroke-opacity=".14" stroke-width="42"/><rect x="11" y="11" width="458" height="238" rx="119" stroke="#160a02" stroke-opacity="0.8" stroke-width="1.500"/><rect x="24" y="24" width="432" height="212" rx="106" stroke="#160a02" stroke-opacity="0.4" stroke-width="1.500"/><rect x="38" y="38" width="404" height="184" rx="92" stroke="#160a02" stroke-opacity="0.4" stroke-width="1.500"/><rect x="52" y="52" width="376" height="156" rx="78" stroke="#160a02" stroke-opacity="0.8" stroke-width="1.500"/><path id="lap" pathLength="100" d="M240 229H130A99 99 0 0 1 130 31H350A99 99 0 0 1 350 229H240" stroke="#160a02" stroke-width="13" stroke-dasharray="0 100"/><path d="M240 208v42" stroke="#fff" stroke-width="5"/></svg><div><span id="left"></span><span id="leftt">hari lagi</span></div></div></div></header>
+<div class="track"><svg viewBox="0 0 480 260" aria-hidden="true"><rect x="31" y="31" width="418" height="198" rx="99" stroke="#081a52" stroke-opacity=".38" stroke-width="42"/><rect x="11" y="11" width="458" height="238" rx="119" stroke="#fff" stroke-opacity="0.8" stroke-width="1.500"/><rect x="24" y="24" width="432" height="212" rx="106" stroke="#fff" stroke-opacity="0.4" stroke-width="1.500"/><rect x="38" y="38" width="404" height="184" rx="92" stroke="#fff" stroke-opacity="0.4" stroke-width="1.500"/><rect x="52" y="52" width="376" height="156" rx="78" stroke="#fff" stroke-opacity="0.8" stroke-width="1.500"/><path id="lap" pathLength="100" d="M240 229H130A99 99 0 0 1 130 31H350A99 99 0 0 1 350 229H240" stroke="#fff" stroke-width="13" stroke-dasharray="0 100"/><path d="M240 208v42" stroke="#ffd43b" stroke-width="5"/></svg><div><span id="left"></span><span id="leftt">hari lagi</span></div></div></div></header>
 <main class="in"><div class="cols"><section class="card">
 <div class="top"><div><h2 id="wk"></h2><p id="when"></p></div><button class="nav" id="prev" aria-label="Minggu sebelumnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="nav" id="next" aria-label="Minggu berikutnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
 <p class="focus" id="focus"></p><button id="now" hidden>Kembali ke minggu ini</button>
