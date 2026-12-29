@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2026-12-30@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20261229T223000Z
 DTEND:20261229T230500Z
 SUMMARY:Easy run 5 km
@@ -28,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20261230T223000Z
 DTEND:20261230T232000Z
 SUMMARY:Easy run 7 km
@@ -47,7 +47,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20261231T223000Z
 DTEND:20261231T232500Z
 SUMMARY:Easy run 8 km
@@ -66,16 +66,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-05@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270104T223000Z
 DTEND:20270104T234500Z
 SUMMARY:Easy run + strides 7 km + ST A
 DESCRIPTION:Easy run + strides: Lari santai\, tutup dengan 4 × 20 detik 
- lari cepat ringan. Pace 6:45–7:30/km\nST A: kaki dan pinggul: Strength
-  training tanpa beban\, utamakan gerakan rapi\n- Squat\, 3 × 12\n- Reve
- rse lunge\, 2 × 10 per kaki\n- Glute bridge\, 3 × 15\n- Calf raise\, 3
-  × 15\n- Plank\, 3 × 30 detik\nChecklist: https://sawall021204.github.
- io/marathon/
+ lari cepat ringan. Pace 6:45–7:30/km\n- Easy run: 6 km. Santai di pace
+  6:45–7:30\n- 4 × 20 detik strides: 1 km. Cepat tapi ringan\, jeda 60
+ –90 detik jog. Jaraknya sudah termasuk jeda\nST A: kaki dan pinggul: S
+ trength training tanpa beban\, utamakan gerakan rapi\n- Squat\, 3 × 12\
+ n- Reverse lunge\, 2 × 10 per kaki\n- Glute bridge\, 3 × 15\n- Calf ra
+ ise\, 3 × 15\n- Plank\, 3 × 30 detik\nChecklist: https://sawall021204.
+ github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Easy run + strides 7 km + ST A
@@ -89,7 +91,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270105T223000Z
 DTEND:20270105T231000Z
 SUMMARY:Easy run 6 km
@@ -108,7 +110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270106T223000Z
 DTEND:20270106T235000Z
 SUMMARY:Easy run 8 km + ST B
@@ -131,7 +133,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270107T223000Z
 DTEND:20270107T230000Z
 SUMMARY:Easy run 4 km
@@ -150,7 +152,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270108T223000Z
 DTEND:20270108T230500Z
 SUMMARY:Easy run 5 km
@@ -169,12 +171,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270109T223000Z
 DTEND:20270109T235500Z
 SUMMARY:Long run 12 km
-DESCRIPTION:Long run: Lari jauh santai. Pace 6:45–7:30/km\nChecklist: h
- ttps://sawall021204.github.io/marathon/
+DESCRIPTION:Long run: Lari jauh santai. Pace 6:45–7:30/km\n- Awal: 2 km
+ . Paling pelan\, anggap ini warm up\n- Inti: 10 km. Santai di pace 6:45
+ –7:30\nChecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run 12 km
@@ -188,16 +191,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-12@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270111T223000Z
 DTEND:20270111T235000Z
 SUMMARY:Easy run + strides 8 km + ST A
 DESCRIPTION:Easy run + strides: Lari santai\, tutup dengan 4 × 20 detik 
- lari cepat ringan. Pace 6:45–7:30/km\nST A: kaki dan pinggul: Strength
-  training tanpa beban\, utamakan gerakan rapi\n- Squat\, 3 × 12\n- Reve
- rse lunge\, 2 × 10 per kaki\n- Glute bridge\, 3 × 15\n- Calf raise\, 3
-  × 15\n- Plank\, 3 × 30 detik\nChecklist: https://sawall021204.github.
- io/marathon/
+ lari cepat ringan. Pace 6:45–7:30/km\n- Easy run: 7 km. Santai di pace
+  6:45–7:30\n- 4 × 20 detik strides: 1 km. Cepat tapi ringan\, jeda 60
+ –90 detik jog. Jaraknya sudah termasuk jeda\nST A: kaki dan pinggul: S
+ trength training tanpa beban\, utamakan gerakan rapi\n- Squat\, 3 × 12\
+ n- Reverse lunge\, 2 × 10 per kaki\n- Glute bridge\, 3 × 15\n- Calf ra
+ ise\, 3 × 15\n- Plank\, 3 × 30 detik\nChecklist: https://sawall021204.
+ github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Easy run + strides 8 km + ST A
@@ -211,7 +216,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-13@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270112T223000Z
 DTEND:20270112T232000Z
 SUMMARY:Easy run 7 km
@@ -230,7 +235,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270113T223000Z
 DTEND:20270113T235000Z
 SUMMARY:Easy run 8 km + ST B
@@ -253,7 +258,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270114T223000Z
 DTEND:20270114T230000Z
 SUMMARY:Easy run 4 km
@@ -272,7 +277,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270115T223000Z
 DTEND:20270115T230500Z
 SUMMARY:Easy run 5 km
@@ -291,12 +296,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-17@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270116T223000Z
 DTEND:20270117T000000Z
 SUMMARY:Long run 13 km
-DESCRIPTION:Long run: Lari jauh santai. Pace 6:45–7:30/km\nChecklist: h
- ttps://sawall021204.github.io/marathon/
+DESCRIPTION:Long run: Lari jauh santai. Pace 6:45–7:30/km\n- Awal: 2 km
+ . Paling pelan\, anggap ini warm up\n- Inti: 11 km. Santai di pace 6:45
+ –7:30\nChecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run 13 km
@@ -310,16 +316,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270118T223000Z
 DTEND:20270118T235000Z
 SUMMARY:Easy run + strides 8 km + ST A
 DESCRIPTION:Easy run + strides: Lari santai\, tutup dengan 4 × 20 detik 
- lari cepat ringan. Pace 6:45–7:30/km\nST A: kaki dan pinggul: Strength
-  training tanpa beban\, utamakan gerakan rapi\n- Squat\, 3 × 12\n- Reve
- rse lunge\, 2 × 10 per kaki\n- Glute bridge\, 3 × 15\n- Calf raise\, 3
-  × 15\n- Plank\, 3 × 30 detik\nChecklist: https://sawall021204.github.
- io/marathon/
+ lari cepat ringan. Pace 6:45–7:30/km\n- Easy run: 7 km. Santai di pace
+  6:45–7:30\n- 4 × 20 detik strides: 1 km. Cepat tapi ringan\, jeda 60
+ –90 detik jog. Jaraknya sudah termasuk jeda\nST A: kaki dan pinggul: S
+ trength training tanpa beban\, utamakan gerakan rapi\n- Squat\, 3 × 12\
+ n- Reverse lunge\, 2 × 10 per kaki\n- Glute bridge\, 3 × 15\n- Calf ra
+ ise\, 3 × 15\n- Plank\, 3 × 30 detik\nChecklist: https://sawall021204.
+ github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Easy run + strides 8 km + ST A
@@ -333,7 +341,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-20@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270119T223000Z
 DTEND:20270119T232000Z
 SUMMARY:Easy run 7 km
@@ -352,7 +360,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270120T223000Z
 DTEND:20270121T000000Z
 SUMMARY:Easy run 9 km + ST B
@@ -375,7 +383,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270121T223000Z
 DTEND:20270121T230500Z
 SUMMARY:Easy run 5 km
@@ -394,7 +402,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270122T223000Z
 DTEND:20270122T231000Z
 SUMMARY:Easy run 6 km
@@ -413,12 +421,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270123T223000Z
 DTEND:20270124T001500Z
 SUMMARY:Long run 15 km
-DESCRIPTION:Long run: Lari jauh santai. Pace 6:45–7:30/km\nChecklist: h
- ttps://sawall021204.github.io/marathon/
+DESCRIPTION:Long run: Lari jauh santai. Pace 6:45–7:30/km\n- Awal: 2 km
+ . Paling pelan\, anggap ini warm up\n- Inti: 13 km. Santai di pace 6:45
+ –7:30\nChecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run 15 km
@@ -432,7 +441,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270125T223000Z
 DTEND:20270125T235000Z
 SUMMARY:Easy run 8 km + ST A
@@ -454,7 +463,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270126T223000Z
 DTEND:20270126T231000Z
 SUMMARY:Easy run 6 km
@@ -473,7 +482,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270127T223000Z
 DTEND:20270127T232500Z
 SUMMARY:Easy run 8 km
@@ -492,7 +501,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270129T223000Z
 DTEND:20270129T230000Z
 SUMMARY:Easy run 4 km
@@ -511,13 +520,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-31@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270130T223000Z
 DTEND:20270131T001000Z
 SUMMARY:Tes 10K 14 km
-DESCRIPTION:Tes 10K: Pemanasan 2 km\, 10 km secepat yang bisa dijaga rata
- \, pendinginan 2 km. Lewati kalau ada nyeri\nChecklist: https://sawall02
- 1204.github.io/marathon/
+DESCRIPTION:Tes 10K: Lari 10 km secepat yang bisa dijaga rata. Lewati kal
+ au ada nyeri\n- Warm up: 2 km. Jog santai\, lalu 3 × 20 detik strides\n
+ - Tes 10K: 10 km. 2 km pertama ditahan\, lalu secepat yang bisa dijaga r
+ ata\n- Cooling down: 2 km. Jog pelan sampai napas normal\nChecklist: htt
+ ps://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tes 10K 14 km
@@ -531,16 +542,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-02@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270201T223000Z
 DTEND:20270202T000000Z
 SUMMARY:Easy run + strides 9 km + ST A
 DESCRIPTION:Easy run + strides: Lari santai\, tutup dengan 4 × 20 detik 
- lari cepat ringan. Pace 6:45–7:30/km\nST A: kaki dan pinggul: Strength
-  training tanpa beban\, utamakan gerakan rapi\n- Squat\, 3 × 12\n- Reve
- rse lunge\, 2 × 10 per kaki\n- Glute bridge\, 3 × 15\n- Calf raise\, 3
-  × 15\n- Plank\, 3 × 30 detik\nChecklist: https://sawall021204.github.
- io/marathon/
+ lari cepat ringan. Pace 6:45–7:30/km\n- Easy run: 8 km. Santai di pace
+  6:45–7:30\n- 4 × 20 detik strides: 1 km. Cepat tapi ringan\, jeda 60
+ –90 detik jog. Jaraknya sudah termasuk jeda\nST A: kaki dan pinggul: S
+ trength training tanpa beban\, utamakan gerakan rapi\n- Squat\, 3 × 12\
+ n- Reverse lunge\, 2 × 10 per kaki\n- Glute bridge\, 3 × 15\n- Calf ra
+ ise\, 3 × 15\n- Plank\, 3 × 30 detik\nChecklist: https://sawall021204.
+ github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Easy run + strides 9 km + ST A
@@ -554,7 +567,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270202T223000Z
 DTEND:20270202T232500Z
 SUMMARY:Easy run 8 km
@@ -573,7 +586,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270203T223000Z
 DTEND:20270204T000000Z
 SUMMARY:Easy run 9 km + ST B
@@ -596,7 +609,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270204T223000Z
 DTEND:20270204T230500Z
 SUMMARY:Easy run 5 km
@@ -615,7 +628,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270205T223000Z
 DTEND:20270205T232000Z
 SUMMARY:Easy run 7 km
@@ -634,12 +647,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-07@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270206T223000Z
 DTEND:20270207T002000Z
 SUMMARY:Long run 16 km
-DESCRIPTION:Long run: Lari jauh santai. Pace 6:45–7:30/km\nChecklist: h
- ttps://sawall021204.github.io/marathon/
+DESCRIPTION:Long run: Lari jauh santai. Pace 6:45–7:30/km\n- Awal: 2 km
+ . Paling pelan\, anggap ini warm up\n- Inti: 14 km. Santai di pace 6:45
+ –7:30\nChecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run 16 km
@@ -653,16 +667,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-09@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270208T223000Z
 DTEND:20270209T000000Z
 SUMMARY:Easy run + strides 9 km + ST A
 DESCRIPTION:Easy run + strides: Lari santai\, tutup dengan 4 × 20 detik 
- lari cepat ringan. Pace 6:45–7:30/km\nST A: kaki dan pinggul: Strength
-  training tanpa beban\, utamakan gerakan rapi\n- Squat\, 3 × 12\n- Reve
- rse lunge\, 2 × 10 per kaki\n- Glute bridge\, 3 × 15\n- Calf raise\, 3
-  × 15\n- Plank\, 3 × 30 detik\nChecklist: https://sawall021204.github.
- io/marathon/
+ lari cepat ringan. Pace 6:45–7:30/km\n- Easy run: 8 km. Santai di pace
+  6:45–7:30\n- 4 × 20 detik strides: 1 km. Cepat tapi ringan\, jeda 60
+ –90 detik jog. Jaraknya sudah termasuk jeda\nST A: kaki dan pinggul: S
+ trength training tanpa beban\, utamakan gerakan rapi\n- Squat\, 3 × 12\
+ n- Reverse lunge\, 2 × 10 per kaki\n- Glute bridge\, 3 × 15\n- Calf ra
+ ise\, 3 × 15\n- Plank\, 3 × 30 detik\nChecklist: https://sawall021204.
+ github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Easy run + strides 9 km + ST A
@@ -676,7 +692,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-10@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270209T223000Z
 DTEND:20270209T232500Z
 SUMMARY:Easy run 8 km
@@ -695,7 +711,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-11@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270210T223000Z
 DTEND:20270211T000500Z
 SUMMARY:Easy run 10 km + ST B
@@ -718,7 +734,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-12@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270211T223000Z
 DTEND:20270211T230500Z
 SUMMARY:Easy run 5 km
@@ -737,7 +753,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270212T223000Z
 DTEND:20270212T232000Z
 SUMMARY:Easy run 7 km
@@ -756,12 +772,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-14@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270213T223000Z
 DTEND:20270214T003000Z
 SUMMARY:Long run 17 km
-DESCRIPTION:Long run: Lari jauh santai. Pace 6:45–7:30/km\nChecklist: h
- ttps://sawall021204.github.io/marathon/
+DESCRIPTION:Long run: Lari jauh santai. Pace 6:45–7:30/km\n- Awal: 2 km
+ . Paling pelan\, anggap ini warm up\n- Inti: 15 km. Santai di pace 6:45
+ –7:30\nChecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run 17 km
@@ -775,16 +792,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-16@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270215T223000Z
 DTEND:20270216T000500Z
 SUMMARY:Easy run + strides 10 km + ST A
 DESCRIPTION:Easy run + strides: Lari santai\, tutup dengan 4 × 20 detik 
- lari cepat ringan. Pace 6:45–7:30/km\nST A: kaki dan pinggul: Strength
-  training tanpa beban\, utamakan gerakan rapi\n- Squat\, 3 × 12\n- Reve
- rse lunge\, 2 × 10 per kaki\n- Glute bridge\, 3 × 15\n- Calf raise\, 3
-  × 15\n- Plank\, 3 × 30 detik\nChecklist: https://sawall021204.github.
- io/marathon/
+ lari cepat ringan. Pace 6:45–7:30/km\n- Easy run: 9 km. Santai di pace
+  6:45–7:30\n- 4 × 20 detik strides: 1 km. Cepat tapi ringan\, jeda 60
+ –90 detik jog. Jaraknya sudah termasuk jeda\nST A: kaki dan pinggul: S
+ trength training tanpa beban\, utamakan gerakan rapi\n- Squat\, 3 × 12\
+ n- Reverse lunge\, 2 × 10 per kaki\n- Glute bridge\, 3 × 15\n- Calf ra
+ ise\, 3 × 15\n- Plank\, 3 × 30 detik\nChecklist: https://sawall021204.
+ github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Easy run + strides 10 km + ST A
@@ -798,7 +817,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-17@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270216T223000Z
 DTEND:20270216T232500Z
 SUMMARY:Easy run 8 km
@@ -817,7 +836,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-18@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270217T223000Z
 DTEND:20270218T000500Z
 SUMMARY:Easy run 10 km + ST B
@@ -840,7 +859,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-19@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270218T223000Z
 DTEND:20270218T230500Z
 SUMMARY:Easy run 5 km
@@ -859,7 +878,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270219T223000Z
 DTEND:20270219T232000Z
 SUMMARY:Easy run 7 km
@@ -878,12 +897,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-21@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270220T223000Z
 DTEND:20270221T003500Z
 SUMMARY:Long run 18 km
-DESCRIPTION:Long run: Lari jauh santai. Pace 6:45–7:30/km\nChecklist: h
- ttps://sawall021204.github.io/marathon/
+DESCRIPTION:Long run: Lari jauh santai. Pace 6:45–7:30/km\n- Awal: 2 km
+ . Paling pelan\, anggap ini warm up\n- Inti: 16 km. Santai di pace 6:45
+ –7:30\n- Makan dan minum: tiap 30–45 menit. Gel atau kurma\, dan air
+ . Latihan untuk hari lomba\nChecklist: https://sawall021204.github.io/ma
+ rathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run 18 km
@@ -897,15 +919,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-23@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270222T223000Z
 DTEND:20270222T235000Z
 SUMMARY:Easy run + strides 8 km + ST A
 DESCRIPTION:Easy run + strides: Lari santai\, tutup dengan 4 × 20 detik 
- lari cepat ringan. Pace 6:45–7:30/km\nST A: kaki dan pinggul: Strength
-  training ringan\, 2 set saja\n- Squat\, 2 × 12\n- Reverse lunge\, 2 ×
-  10 per kaki\n- Glute bridge\, 2 × 15\n- Calf raise\, 2 × 15\n- Plank\
- , 2 × 30 detik\nChecklist: https://sawall021204.github.io/marathon/
+ lari cepat ringan. Pace 6:45–7:30/km\n- Easy run: 7 km. Santai di pace
+  6:45–7:30\n- 4 × 20 detik strides: 1 km. Cepat tapi ringan\, jeda 60
+ –90 detik jog. Jaraknya sudah termasuk jeda\nST A: kaki dan pinggul: S
+ trength training ringan\, 2 set saja\n- Squat\, 2 × 12\n- Reverse lunge
+ \, 2 × 10 per kaki\n- Glute bridge\, 2 × 15\n- Calf raise\, 2 × 15\n-
+  Plank\, 2 × 30 detik\nChecklist: https://sawall021204.github.io/marath
+ on/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Easy run + strides 8 km + ST A
@@ -919,7 +944,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-24@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270223T223000Z
 DTEND:20270223T232000Z
 SUMMARY:Easy run 7 km
@@ -938,7 +963,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-25@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270224T223000Z
 DTEND:20270224T235000Z
 SUMMARY:Easy run 8 km + ST B
@@ -961,7 +986,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-26@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270225T223000Z
 DTEND:20270225T230500Z
 SUMMARY:Easy run 5 km
@@ -980,7 +1005,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270226T223000Z
 DTEND:20270226T230500Z
 SUMMARY:Easy run 5 km
@@ -999,12 +1024,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270227T223000Z
 DTEND:20270228T001000Z
 SUMMARY:Long run 14 km
-DESCRIPTION:Long run: Lari jauh santai. Pace 6:45–7:30/km\nChecklist: h
- ttps://sawall021204.github.io/marathon/
+DESCRIPTION:Long run: Lari jauh santai. Pace 6:45–7:30/km\n- Awal: 2 km
+ . Paling pelan\, anggap ini warm up\n- Inti: 12 km. Santai di pace 6:45
+ –7:30\nChecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run 14 km
@@ -1018,16 +1044,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-02@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270301T223000Z
 DTEND:20270302T000500Z
 SUMMARY:Tempo run 10 km + ST A
 DESCRIPTION:Tempo run: Agak berat tapi stabil: 3 × 8 menit\, jeda 2 meni
- t jog. Pace 5:45–5:55/km\nST A: kaki dan pinggul: Strength training de
- ngan beban dumbbell atau ransel\n- Goblet squat\, 3 × 8\n- Bulgarian sp
- lit squat\, 3 × 8 per kaki\n- Single-leg glute bridge\, 3 × 10 per kak
- i\n- Single-leg calf raise\, 3 × 12 per kaki\n- Plank\, 3 × 45 detik\n
- Checklist: https://sawall021204.github.io/marathon/
+ t jog. Pace 5:45–5:55/km\n- Warm up: 3\,4 km. Jog santai di pace 6:45
+ –7:30\n- 3 × 8 menit: 4\,1 km. Agak berat tapi stabil di pace 5:45–
+ 5:55\n- Jeda jog: 0\,5 km. 2 menit jog pelan di antara repetisi\n- Cooli
+ ng down: 2 km. Jog pelan sampai napas normal\nST A: kaki dan pinggul: St
+ rength training dengan beban dumbbell atau ransel\n- Goblet squat\, 3 ×
+  8\n- Bulgarian split squat\, 3 × 8 per kaki\n- Single-leg glute bridge
+ \, 3 × 10 per kaki\n- Single-leg calf raise\, 3 × 12 per kaki\n- Plank
+ \, 3 × 45 detik\nChecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tempo run 10 km + ST A
@@ -1041,7 +1070,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-03@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270302T223000Z
 DTEND:20270302T232500Z
 SUMMARY:Easy run 8 km
@@ -1060,7 +1089,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-04@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270303T223000Z
 DTEND:20270304T000500Z
 SUMMARY:Easy run 10 km + ST B
@@ -1083,7 +1112,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-05@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270304T223000Z
 DTEND:20270304T230500Z
 SUMMARY:Easy run 5 km
@@ -1102,7 +1131,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-06@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270305T223000Z
 DTEND:20270305T232500Z
 SUMMARY:Easy run 8 km
@@ -1121,12 +1150,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-07@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270306T223000Z
 DTEND:20270307T004500Z
 SUMMARY:Long run 19 km
-DESCRIPTION:Long run: Lari jauh santai. Pace 6:45–7:30/km\nChecklist: h
- ttps://sawall021204.github.io/marathon/
+DESCRIPTION:Long run: Lari jauh santai. Pace 6:45–7:30/km\n- Awal: 2 km
+ . Paling pelan\, anggap ini warm up\n- Inti: 17 km. Santai di pace 6:45
+ –7:30\n- Makan dan minum: tiap 30–45 menit. Gel atau kurma\, dan air
+ . Latihan untuk hari lomba\nChecklist: https://sawall021204.github.io/ma
+ rathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run 19 km
@@ -1140,16 +1172,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-09@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270308T223000Z
 DTEND:20270308T235000Z
 SUMMARY:Tempo run 8 km + ST A
 DESCRIPTION:Tempo run: Agak berat tapi stabil: 2 × 8 menit\, jeda 2 meni
- t jog. Pace 5:45–5:55/km\nST A: kaki dan pinggul: Strength training ri
- ngan\, 2 set saja\n- Goblet squat\, 2 × 8\n- Bulgarian split squat\, 2 
- × 8 per kaki\n- Single-leg glute bridge\, 2 × 10 per kaki\n- Single-le
- g calf raise\, 2 × 12 per kaki\n- Plank\, 2 × 45 detik\nChecklist: htt
- ps://sawall021204.github.io/marathon/
+ t jog. Pace 5:45–5:55/km\n- Warm up: 3 km. Jog santai di pace 6:45–7
+ :30\n- 2 × 8 menit: 2\,7 km. Agak berat tapi stabil di pace 5:45–5:55
+ \n- Jeda jog: 0\,3 km. 2 menit jog pelan di antara repetisi\n- Cooling d
+ own: 2 km. Jog pelan sampai napas normal\nST A: kaki dan pinggul: Streng
+ th training ringan\, 2 set saja\n- Goblet squat\, 2 × 8\n- Bulgarian sp
+ lit squat\, 2 × 8 per kaki\n- Single-leg glute bridge\, 2 × 10 per kak
+ i\n- Single-leg calf raise\, 2 × 12 per kaki\n- Plank\, 2 × 45 detik\n
+ Checklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tempo run 8 km + ST A
@@ -1163,7 +1198,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-10@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270309T223000Z
 DTEND:20270309T232000Z
 SUMMARY:Easy run 7 km
@@ -1182,7 +1217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-11@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270310T223000Z
 DTEND:20270310T235000Z
 SUMMARY:Easy run 8 km + ST B
@@ -1205,7 +1240,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-12@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270311T223000Z
 DTEND:20270311T230500Z
 SUMMARY:Easy run 5 km
@@ -1224,7 +1259,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-13@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270312T223000Z
 DTEND:20270312T231000Z
 SUMMARY:Easy run 6 km
@@ -1243,12 +1278,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-14@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270313T223000Z
 DTEND:20270314T002000Z
 SUMMARY:Long run 16 km
-DESCRIPTION:Long run: Lari jauh santai. Pace 6:45–7:30/km\nChecklist: h
- ttps://sawall021204.github.io/marathon/
+DESCRIPTION:Long run: Lari jauh santai. Pace 6:45–7:30/km\n- Awal: 2 km
+ . Paling pelan\, anggap ini warm up\n- Inti: 14 km. Santai di pace 6:45
+ –7:30\nChecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run 16 km
@@ -1262,16 +1298,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-16@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270315T223000Z
 DTEND:20270316T000500Z
 SUMMARY:Tempo run 10 km + ST A
 DESCRIPTION:Tempo run: Agak berat tapi stabil: 3 × 10 menit\, jeda 2 men
- it jog. Pace 5:20–5:30/km\nST A: kaki dan pinggul: Strength training d
- engan beban dumbbell atau ransel\n- Goblet squat\, 3 × 8\n- Bulgarian s
- plit squat\, 3 × 8 per kaki\n- Single-leg glute bridge\, 3 × 10 per ka
- ki\n- Single-leg calf raise\, 3 × 12 per kaki\n- Plank\, 3 × 45 detik\
- nChecklist: https://sawall021204.github.io/marathon/
+ it jog. Pace 5:20–5:30/km\n- Warm up: 2\,5 km. Jog santai di pace 6:45
+ –7:30\n- 3 × 10 menit: 5\,5 km. Agak berat tapi stabil di pace 5:20
+ –5:30\n- Jeda jog: 0\,5 km. 2 menit jog pelan di antara repetisi\n- Co
+ oling down: 1\,5 km. Jog pelan sampai napas normal\nST A: kaki dan pingg
+ ul: Strength training dengan beban dumbbell atau ransel\n- Goblet squat\
+ , 3 × 8\n- Bulgarian split squat\, 3 × 8 per kaki\n- Single-leg glute 
+ bridge\, 3 × 10 per kaki\n- Single-leg calf raise\, 3 × 12 per kaki\n-
+  Plank\, 3 × 45 detik\nChecklist: https://sawall021204.github.io/marath
+ on/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tempo run 10 km + ST A
@@ -1285,7 +1325,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-17@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270316T223000Z
 DTEND:20270316T232500Z
 SUMMARY:Easy run 8 km
@@ -1304,7 +1344,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-18@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270317T223000Z
 DTEND:20270318T002000Z
 SUMMARY:Easy run 12 km + ST B
@@ -1327,7 +1367,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-19@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270318T223000Z
 DTEND:20270318T231000Z
 SUMMARY:Easy run 6 km
@@ -1346,7 +1386,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-20@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270319T223000Z
 DTEND:20270319T232500Z
 SUMMARY:Easy run 8 km
@@ -1365,12 +1405,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-21@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270320T223000Z
 DTEND:20270321T005500Z
 SUMMARY:Long run 21 km
 DESCRIPTION:Long run: Lari jauh santai\, sambil latihan makan dan minum. 
- Pace 6:25–7:00/km\nChecklist: https://sawall021204.github.io/marathon/
+ Pace 6:25–7:00/km\n- Awal: 2 km. Paling pelan\, anggap ini warm up\n- 
+ Inti: 19 km. Santai di pace 6:25–7:00\n- Makan dan minum: tiap 30–45
+  menit. Gel atau kurma\, dan air. Latihan untuk hari lomba\nChecklist: h
+ ttps://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run 21 km
@@ -1384,16 +1427,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-23@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270322T223000Z
 DTEND:20270323T001000Z
 SUMMARY:Tempo run 11 km + ST A
 DESCRIPTION:Tempo run: Agak berat tapi stabil: 3 × 12 menit\, jeda 2 men
- it jog. Pace 5:20–5:30/km\nST A: kaki dan pinggul: Strength training d
- engan beban dumbbell atau ransel\n- Goblet squat\, 3 × 8\n- Bulgarian s
- plit squat\, 3 × 8 per kaki\n- Single-leg glute bridge\, 3 × 10 per ka
- ki\n- Single-leg calf raise\, 3 × 12 per kaki\n- Plank\, 3 × 45 detik\
- nChecklist: https://sawall021204.github.io/marathon/
+ it jog. Pace 5:20–5:30/km\n- Warm up: 2\,4 km. Jog santai di pace 6:45
+ –7:30\n- 3 × 12 menit: 6\,6 km. Agak berat tapi stabil di pace 5:20
+ –5:30\n- Jeda jog: 0\,5 km. 2 menit jog pelan di antara repetisi\n- Co
+ oling down: 1\,5 km. Jog pelan sampai napas normal\nST A: kaki dan pingg
+ ul: Strength training dengan beban dumbbell atau ransel\n- Goblet squat\
+ , 3 × 8\n- Bulgarian split squat\, 3 × 8 per kaki\n- Single-leg glute 
+ bridge\, 3 × 10 per kaki\n- Single-leg calf raise\, 3 × 12 per kaki\n-
+  Plank\, 3 × 45 detik\nChecklist: https://sawall021204.github.io/marath
+ on/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tempo run 11 km + ST A
@@ -1407,7 +1454,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-24@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270323T223000Z
 DTEND:20270323T233500Z
 SUMMARY:Easy run 9 km
@@ -1426,7 +1473,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-25@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270324T223000Z
 DTEND:20270325T002500Z
 SUMMARY:Easy run 13 km + ST B
@@ -1449,7 +1496,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-26@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270325T223000Z
 DTEND:20270325T231000Z
 SUMMARY:Easy run 6 km
@@ -1468,7 +1515,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-27@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270326T223000Z
 DTEND:20270326T232500Z
 SUMMARY:Easy run 8 km
@@ -1487,13 +1534,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-28@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270327T223000Z
 DTEND:20270328T011000Z
 SUMMARY:Long run 23 km
 DESCRIPTION:Long run: Lari jauh\, 6 km terakhir di pace maraton (5:35–5
- :40). Pace 6:25–7:00/km\nChecklist: https://sawall021204.github.io/mar
- athon/
+ :40). Pace 6:25–7:00/km\n- Awal: 2 km. Paling pelan\, anggap ini warm 
+ up\n- Inti: 15 km. Santai di pace 6:25–7:00\n- Pace maraton: 6 km. Di 
+ pace 5:35–5:40\, saat kaki sudah lelah\n- Makan dan minum: tiap 30–4
+ 5 menit. Gel atau kurma\, dan air. Latihan untuk hari lomba\nChecklist: 
+ https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run 23 km
@@ -1507,16 +1557,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-30@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270329T223000Z
 DTEND:20270330T000000Z
 SUMMARY:Interval 9 km + ST A
 DESCRIPTION:Interval: Lari cepat berulang: 3 × 1 km\, jeda 2–3 menit j
- og. Pace 5:05–5:15/km\nST A: kaki dan pinggul: Strength training ringa
- n\, 2 set saja\n- Goblet squat\, 2 × 8\n- Bulgarian split squat\, 2 × 
- 8 per kaki\n- Single-leg glute bridge\, 2 × 10 per kaki\n- Single-leg c
- alf raise\, 2 × 12 per kaki\n- Plank\, 2 × 45 detik\nChecklist: https:
- //sawall021204.github.io/marathon/
+ og. Pace 5:05–5:15/km\n- Warm up: 3\,3 km. Jog santai di pace 6:45–7
+ :30\, lalu 3 × 20 detik strides\n- 3 × 1 km: 3 km. Cepat tapi terkontr
+ ol di pace 5:05–5:15\n- Jeda jog: 0\,7 km. 2–3 menit jog pelan di an
+ tara repetisi\n- Cooling down: 2 km. Jog pelan sampai napas normal\nST A
+ : kaki dan pinggul: Strength training ringan\, 2 set saja\n- Goblet squa
+ t\, 2 × 8\n- Bulgarian split squat\, 2 × 8 per kaki\n- Single-leg glut
+ e bridge\, 2 × 10 per kaki\n- Single-leg calf raise\, 2 × 12 per kaki\
+ n- Plank\, 2 × 45 detik\nChecklist: https://sawall021204.github.io/mara
+ thon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Interval 9 km + ST A
@@ -1530,7 +1584,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-31@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270330T223000Z
 DTEND:20270330T232500Z
 SUMMARY:Easy run 8 km
@@ -1549,7 +1603,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-01@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270331T223000Z
 DTEND:20270331T233500Z
 SUMMARY:Easy run 9 km
@@ -1568,7 +1622,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-02@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270401T223000Z
 DTEND:20270401T231000Z
 SUMMARY:Easy run 6 km
@@ -1587,7 +1641,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-03@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270402T223000Z
 DTEND:20270402T231000Z
 SUMMARY:Easy run 6 km
@@ -1606,13 +1660,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-04@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270403T223000Z
 DTEND:20270404T003500Z
 SUMMARY:Tes 10K 18 km
-DESCRIPTION:Tes 10K: Target 53 menit atau lebih cepat. Pemanasan 4 km\, t
- es 10 km\, pendinginan 4 km. Pace 5:18/km\nChecklist: https://sawall0212
- 04.github.io/marathon/
+DESCRIPTION:Tes 10K: Target 53 menit atau lebih cepat. Pace 5:18/km\n- Wa
+ rm up: 4 km. Jog santai\, lalu 3 × 20 detik strides\n- Tes 10K: 10 km. 
+ Rata di pace 5:18\n- Cooling down: 4 km. Jog pelan sampai napas normal\n
+ Checklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tes 10K 18 km
@@ -1626,16 +1681,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-06@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270405T223000Z
 DTEND:20270406T002000Z
 SUMMARY:Tempo run 12 km + ST A
 DESCRIPTION:Tempo run: Agak berat tapi stabil: 2 × 15 menit\, jeda 3 men
- it jog. Pace 5:20–5:30/km\nST A: kaki dan pinggul: Strength training d
- engan beban dumbbell atau ransel\n- Goblet squat\, 3 × 8\n- Bulgarian s
- plit squat\, 3 × 8 per kaki\n- Single-leg glute bridge\, 3 × 10 per ka
- ki\n- Single-leg calf raise\, 3 × 12 per kaki\n- Plank\, 3 × 45 detik\
- nChecklist: https://sawall021204.github.io/marathon/
+ it jog. Pace 5:20–5:30/km\n- Warm up: 3\,6 km. Jog santai di pace 6:45
+ –7:30\n- 2 × 15 menit: 5\,5 km. Agak berat tapi stabil di pace 5:20
+ –5:30\n- Jeda jog: 0\,4 km. 3 menit jog pelan di antara repetisi\n- Co
+ oling down: 2\,5 km. Jog pelan sampai napas normal\nST A: kaki dan pingg
+ ul: Strength training dengan beban dumbbell atau ransel\n- Goblet squat\
+ , 3 × 8\n- Bulgarian split squat\, 3 × 8 per kaki\n- Single-leg glute 
+ bridge\, 3 × 10 per kaki\n- Single-leg calf raise\, 3 × 12 per kaki\n-
+  Plank\, 3 × 45 detik\nChecklist: https://sawall021204.github.io/marath
+ on/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tempo run 12 km + ST A
@@ -1649,7 +1708,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-07@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270406T223000Z
 DTEND:20270406T234000Z
 SUMMARY:Easy run 10 km
@@ -1668,7 +1727,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-08@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270407T223000Z
 DTEND:20270408T002500Z
 SUMMARY:Easy run 13 km + ST B
@@ -1691,7 +1750,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-09@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270408T223000Z
 DTEND:20270408T231000Z
 SUMMARY:Easy run 6 km
@@ -1710,12 +1769,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-10@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270409T223000Z
 DTEND:20270409T235500Z
 SUMMARY:Long run\, hari 1 12 km
 DESCRIPTION:Long run\, hari 1: Lari jauh santai\, besok long run lagi. Pa
- ce 6:25–7:00/km\nChecklist: https://sawall021204.github.io/marathon/
+ ce 6:25–7:00/km\n- Awal: 2 km. Paling pelan\, anggap ini warm up\n- In
+ ti: 10 km. Santai di pace 6:25–7:00\nChecklist: https://sawall021204.g
+ ithub.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run\, hari 1 12 km
@@ -1729,13 +1790,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-11@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270410T223000Z
 DTEND:20270411T012500Z
 SUMMARY:Long run\, hari 2 25 km
 DESCRIPTION:Long run\, hari 2: Lari jauh santai. Potong ke 16–18 km kal
- au kaki sangat berat. Pace 6:25–7:00/km\nChecklist: https://sawall0212
- 04.github.io/marathon/
+ au kaki sangat berat. Pace 6:25–7:00/km\n- Awal: 2 km. Paling pelan\, 
+ anggap ini warm up\n- Inti: 23 km. Santai di pace 6:25–7:00\n- Makan d
+ an minum: tiap 30–45 menit. Gel atau kurma\, dan air. Latihan untuk ha
+ ri lomba\nChecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run\, hari 2 25 km
@@ -1749,16 +1812,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-13@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270412T223000Z
 DTEND:20270413T002000Z
 SUMMARY:Tempo run 12 km + ST A
 DESCRIPTION:Tempo run: Agak berat tapi stabil: 2 × 20 menit\, jeda 3 men
- it jog. Pace 5:20–5:30/km\nST A: kaki dan pinggul: Strength training d
- engan beban dumbbell atau ransel\n- Goblet squat\, 3 × 8\n- Bulgarian s
- plit squat\, 3 × 8 per kaki\n- Single-leg glute bridge\, 3 × 10 per ka
- ki\n- Single-leg calf raise\, 3 × 12 per kaki\n- Plank\, 3 × 45 detik\
- nChecklist: https://sawall021204.github.io/marathon/
+ it jog. Pace 5:20–5:30/km\n- Warm up: 2\,7 km. Jog santai di pace 6:45
+ –7:30\n- 2 × 20 menit: 7\,4 km. Agak berat tapi stabil di pace 5:20
+ –5:30\n- Jeda jog: 0\,4 km. 3 menit jog pelan di antara repetisi\n- Co
+ oling down: 1\,5 km. Jog pelan sampai napas normal\nST A: kaki dan pingg
+ ul: Strength training dengan beban dumbbell atau ransel\n- Goblet squat\
+ , 3 × 8\n- Bulgarian split squat\, 3 × 8 per kaki\n- Single-leg glute 
+ bridge\, 3 × 10 per kaki\n- Single-leg calf raise\, 3 × 12 per kaki\n-
+  Plank\, 3 × 45 detik\nChecklist: https://sawall021204.github.io/marath
+ on/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tempo run 12 km + ST A
@@ -1772,7 +1839,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-14@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270413T223000Z
 DTEND:20270413T234000Z
 SUMMARY:Easy run 10 km
@@ -1791,7 +1858,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-15@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270414T223000Z
 DTEND:20270415T004000Z
 SUMMARY:Easy run 15 km + ST B
@@ -1814,7 +1881,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-16@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270415T223000Z
 DTEND:20270415T231000Z
 SUMMARY:Easy run 6 km
@@ -1833,7 +1900,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-17@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270416T223000Z
 DTEND:20270416T232500Z
 SUMMARY:Easy run 8 km
@@ -1852,13 +1919,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-18@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270417T223000Z
 DTEND:20270418T014500Z
 SUMMARY:Long run 28 km
 DESCRIPTION:Long run: Lari jauh\, 10 km terakhir di pace maraton (5:35–
- 5:40). Pace 6:25–7:00/km\nChecklist: https://sawall021204.github.io/ma
- rathon/
+ 5:40). Pace 6:25–7:00/km\n- Awal: 2 km. Paling pelan\, anggap ini warm
+  up\n- Inti: 16 km. Santai di pace 6:25–7:00\n- Pace maraton: 10 km. D
+ i pace 5:35–5:40\, saat kaki sudah lelah\n- Makan dan minum: tiap 30
+ –45 menit. Gel atau kurma\, dan air. Latihan untuk hari lomba\nCheckli
+ st: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run 28 km
@@ -1872,16 +1942,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-20@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270419T223000Z
 DTEND:20270420T000500Z
 SUMMARY:Interval 10 km + ST A
 DESCRIPTION:Interval: Lari cepat berulang: 3 × 1 km\, jeda 2–3 menit j
- og. Pace 5:05–5:15/km\nST A: kaki dan pinggul: Strength training ringa
- n\, 2 set saja\n- Goblet squat\, 2 × 8\n- Bulgarian split squat\, 2 × 
- 8 per kaki\n- Single-leg glute bridge\, 2 × 10 per kaki\n- Single-leg c
- alf raise\, 2 × 12 per kaki\n- Plank\, 2 × 45 detik\nChecklist: https:
- //sawall021204.github.io/marathon/
+ og. Pace 5:05–5:15/km\n- Warm up: 3\,8 km. Jog santai di pace 6:45–7
+ :30\, lalu 3 × 20 detik strides\n- 3 × 1 km: 3 km. Cepat tapi terkontr
+ ol di pace 5:05–5:15\n- Jeda jog: 0\,7 km. 2–3 menit jog pelan di an
+ tara repetisi\n- Cooling down: 2\,5 km. Jog pelan sampai napas normal\nS
+ T A: kaki dan pinggul: Strength training ringan\, 2 set saja\n- Goblet s
+ quat\, 2 × 8\n- Bulgarian split squat\, 2 × 8 per kaki\n- Single-leg g
+ lute bridge\, 2 × 10 per kaki\n- Single-leg calf raise\, 2 × 12 per ka
+ ki\n- Plank\, 2 × 45 detik\nChecklist: https://sawall021204.github.io/m
+ arathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Interval 10 km + ST A
@@ -1895,7 +1969,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-21@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270420T223000Z
 DTEND:20270420T232500Z
 SUMMARY:Easy run 8 km
@@ -1914,7 +1988,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-22@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270421T223000Z
 DTEND:20270421T233500Z
 SUMMARY:Easy run 9 km
@@ -1933,7 +2007,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-23@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270422T223000Z
 DTEND:20270422T231000Z
 SUMMARY:Easy run 6 km
@@ -1952,7 +2026,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-24@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270423T223000Z
 DTEND:20270423T231000Z
 SUMMARY:Easy run 6 km
@@ -1971,12 +2045,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-25@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270424T223000Z
 DTEND:20270425T010000Z
 SUMMARY:Tes half marathon 21\,1 km
 DESCRIPTION:Tes half marathon: Target 1:55 atau lebih cepat. Pace 5:27/km
- \nChecklist: https://sawall021204.github.io/marathon/
+ \n- Warm up: 10 menit. Jog santai\, di luar jarak 21\,1 km\n- Awal: 3 km
+ . Ditahan di pace 5:30–5:35\n- Inti: 18\,1 km. Rata di pace 5:25–5:2
+ 7\nChecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tes half marathon 21\,1 km
@@ -1990,7 +2066,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-27@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270426T223000Z
 DTEND:20270427T000500Z
 SUMMARY:Easy run 10 km + ST A
@@ -2013,7 +2089,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-28@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270427T223000Z
 DTEND:20270427T234000Z
 SUMMARY:Easy run 10 km
@@ -2032,7 +2108,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-29@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270428T223000Z
 DTEND:20270429T003500Z
 SUMMARY:Easy run 14 km + ST B
@@ -2055,7 +2131,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-30@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270429T223000Z
 DTEND:20270429T231000Z
 SUMMARY:Easy run 6 km
@@ -2074,12 +2150,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-01@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270430T223000Z
 DTEND:20270501T002000Z
 SUMMARY:Long run\, hari 1 16 km
 DESCRIPTION:Long run\, hari 1: Lari jauh santai\, besok long run lagi. Pa
- ce 6:25–7:00/km\nChecklist: https://sawall021204.github.io/marathon/
+ ce 6:25–7:00/km\n- Awal: 2 km. Paling pelan\, anggap ini warm up\n- In
+ ti: 14 km. Santai di pace 6:25–7:00\nChecklist: https://sawall021204.g
+ ithub.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run\, hari 1 16 km
@@ -2093,13 +2171,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-02@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270501T223000Z
 DTEND:20270502T013000Z
 SUMMARY:Long run\, hari 2 26 km
 DESCRIPTION:Long run\, hari 2: Lari jauh santai. Potong ke 16–18 km kal
- au kaki sangat berat. Pace 6:25–7:00/km\nChecklist: https://sawall0212
- 04.github.io/marathon/
+ au kaki sangat berat. Pace 6:25–7:00/km\n- Awal: 2 km. Paling pelan\, 
+ anggap ini warm up\n- Inti: 24 km. Santai di pace 6:25–7:00\n- Makan d
+ an minum: tiap 30–45 menit. Gel atau kurma\, dan air. Latihan untuk ha
+ ri lomba\nChecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run\, hari 2 26 km
@@ -2113,16 +2193,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-04@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270503T223000Z
 DTEND:20270504T002500Z
 SUMMARY:Tempo run 13 km + ST A
 DESCRIPTION:Tempo run: Agak berat tapi stabil: 2 × 20 menit\, jeda 3 men
- it jog. Pace 5:20–5:30/km\nST A: kaki dan pinggul: Strength training d
- engan beban dumbbell atau ransel\n- Goblet squat\, 3 × 8\n- Bulgarian s
- plit squat\, 3 × 8 per kaki\n- Single-leg glute bridge\, 3 × 10 per ka
- ki\n- Single-leg calf raise\, 3 × 12 per kaki\n- Plank\, 3 × 45 detik\
- nChecklist: https://sawall021204.github.io/marathon/
+ it jog. Pace 5:20–5:30/km\n- Warm up: 3\,2 km. Jog santai di pace 6:45
+ –7:30\n- 2 × 20 menit: 7\,4 km. Agak berat tapi stabil di pace 5:20
+ –5:30\n- Jeda jog: 0\,4 km. 3 menit jog pelan di antara repetisi\n- Co
+ oling down: 2 km. Jog pelan sampai napas normal\nST A: kaki dan pinggul:
+  Strength training dengan beban dumbbell atau ransel\n- Goblet squat\, 3
+  × 8\n- Bulgarian split squat\, 3 × 8 per kaki\n- Single-leg glute bri
+ dge\, 3 × 10 per kaki\n- Single-leg calf raise\, 3 × 12 per kaki\n- Pl
+ ank\, 3 × 45 detik\nChecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tempo run 13 km + ST A
@@ -2136,7 +2219,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-05@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270504T223000Z
 DTEND:20270504T234000Z
 SUMMARY:Easy run 10 km
@@ -2155,7 +2238,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-06@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270505T223000Z
 DTEND:20270506T004500Z
 SUMMARY:Easy run 16 km + ST B
@@ -2178,7 +2261,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-07@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270506T223000Z
 DTEND:20270506T232500Z
 SUMMARY:Easy run 8 km
@@ -2197,7 +2280,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-08@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270507T223000Z
 DTEND:20270507T232500Z
 SUMMARY:Easy run 8 km
@@ -2216,13 +2299,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-09@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270508T223000Z
 DTEND:20270509T020000Z
 SUMMARY:Long run 30 km
 DESCRIPTION:Long run: Lari jauh\, 14 km terakhir di pace maraton (5:35–
- 5:40). Pace 6:25–7:00/km\nChecklist: https://sawall021204.github.io/ma
- rathon/
+ 5:40). Pace 6:25–7:00/km\n- Awal: 2 km. Paling pelan\, anggap ini warm
+  up\n- Inti: 14 km. Santai di pace 6:25–7:00\n- Pace maraton: 14 km. D
+ i pace 5:35–5:40\, saat kaki sudah lelah\n- Makan dan minum: tiap 30
+ –45 menit. Gel atau kurma\, dan air. Latihan untuk hari lomba\nCheckli
+ st: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run 30 km
@@ -2236,16 +2322,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-11@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270510T223000Z
 DTEND:20270511T000500Z
 SUMMARY:Interval 10 km + ST A
 DESCRIPTION:Interval: Lari cepat berulang: 4 × 1 km\, jeda 2–3 menit j
- og. Pace 5:05–5:15/km\nST A: kaki dan pinggul: Strength training ringa
- n\, 2 set saja\n- Goblet squat\, 2 × 8\n- Bulgarian split squat\, 2 × 
- 8 per kaki\n- Single-leg glute bridge\, 2 × 10 per kaki\n- Single-leg c
- alf raise\, 2 × 12 per kaki\n- Plank\, 2 × 45 detik\nChecklist: https:
- //sawall021204.github.io/marathon/
+ og. Pace 5:05–5:15/km\n- Warm up: 3 km. Jog santai di pace 6:45–7:30
+ \, lalu 3 × 20 detik strides\n- 4 × 1 km: 4 km. Cepat tapi terkontrol 
+ di pace 5:05–5:15\n- Jeda jog: 1 km. 2–3 menit jog pelan di antara r
+ epetisi\n- Cooling down: 2 km. Jog pelan sampai napas normal\nST A: kaki
+  dan pinggul: Strength training ringan\, 2 set saja\n- Goblet squat\, 2 
+ × 8\n- Bulgarian split squat\, 2 × 8 per kaki\n- Single-leg glute brid
+ ge\, 2 × 10 per kaki\n- Single-leg calf raise\, 2 × 12 per kaki\n- Pla
+ nk\, 2 × 45 detik\nChecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Interval 10 km + ST A
@@ -2259,7 +2348,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-12@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270511T223000Z
 DTEND:20270511T232500Z
 SUMMARY:Easy run 8 km
@@ -2278,7 +2367,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-13@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270512T223000Z
 DTEND:20270513T000500Z
 SUMMARY:Easy run 10 km + ST B
@@ -2301,7 +2390,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-14@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270513T223000Z
 DTEND:20270513T231000Z
 SUMMARY:Easy run 6 km
@@ -2320,7 +2409,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-15@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270514T223000Z
 DTEND:20270514T232000Z
 SUMMARY:Easy run 7 km
@@ -2339,12 +2428,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-16@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270515T223000Z
 DTEND:20270516T005000Z
 SUMMARY:Long run 20 km
 DESCRIPTION:Long run: Lari jauh santai\, sambil latihan makan dan minum. 
- Pace 6:25–7:00/km\nChecklist: https://sawall021204.github.io/marathon/
+ Pace 6:25–7:00/km\n- Awal: 2 km. Paling pelan\, anggap ini warm up\n- 
+ Inti: 18 km. Santai di pace 6:25–7:00\n- Makan dan minum: tiap 30–45
+  menit. Gel atau kurma\, dan air. Latihan untuk hari lomba\nChecklist: h
+ ttps://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run 20 km
@@ -2358,16 +2450,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-18@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270517T223000Z
 DTEND:20270518T002500Z
 SUMMARY:Tempo run 13 km + ST A
 DESCRIPTION:Tempo run: Agak berat tapi stabil: 2 × 20 menit\, jeda 3 men
- it jog. Pace 5:20–5:30/km\nST A: kaki dan pinggul: Strength training d
- engan beban dumbbell atau ransel\n- Goblet squat\, 3 × 8\n- Bulgarian s
- plit squat\, 3 × 8 per kaki\n- Single-leg glute bridge\, 3 × 10 per ka
- ki\n- Single-leg calf raise\, 3 × 12 per kaki\n- Plank\, 3 × 45 detik\
- nChecklist: https://sawall021204.github.io/marathon/
+ it jog. Pace 5:20–5:30/km\n- Warm up: 3\,2 km. Jog santai di pace 6:45
+ –7:30\n- 2 × 20 menit: 7\,4 km. Agak berat tapi stabil di pace 5:20
+ –5:30\n- Jeda jog: 0\,4 km. 3 menit jog pelan di antara repetisi\n- Co
+ oling down: 2 km. Jog pelan sampai napas normal\nST A: kaki dan pinggul:
+  Strength training dengan beban dumbbell atau ransel\n- Goblet squat\, 3
+  × 8\n- Bulgarian split squat\, 3 × 8 per kaki\n- Single-leg glute bri
+ dge\, 3 × 10 per kaki\n- Single-leg calf raise\, 3 × 12 per kaki\n- Pl
+ ank\, 3 × 45 detik\nChecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Tempo run 13 km + ST A
@@ -2381,7 +2476,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-19@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270518T223000Z
 DTEND:20270518T234000Z
 SUMMARY:Easy run 10 km
@@ -2400,7 +2495,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-20@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270519T223000Z
 DTEND:20270520T003500Z
 SUMMARY:Easy run 14 km + ST B
@@ -2423,7 +2518,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-21@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270520T223000Z
 DTEND:20270520T231000Z
 SUMMARY:Easy run 6 km
@@ -2442,12 +2537,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-22@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270521T223000Z
 DTEND:20270522T001000Z
 SUMMARY:Long run\, hari 1 14 km
 DESCRIPTION:Long run\, hari 1: Lari jauh santai\, besok long run lagi. Pa
- ce 6:25–7:00/km\nChecklist: https://sawall021204.github.io/marathon/
+ ce 6:25–7:00/km\n- Awal: 2 km. Paling pelan\, anggap ini warm up\n- In
+ ti: 12 km. Santai di pace 6:25–7:00\nChecklist: https://sawall021204.g
+ ithub.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run\, hari 1 14 km
@@ -2461,13 +2558,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-23@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270522T223000Z
 DTEND:20270523T021500Z
 SUMMARY:Long run\, hari 2 32 km
 DESCRIPTION:Long run\, hari 2: Lari jauh santai. Potong ke 16–18 km kal
- au kaki sangat berat. Pace 6:25–7:00/km\nChecklist: https://sawall0212
- 04.github.io/marathon/
+ au kaki sangat berat. Pace 6:25–7:00/km\n- Awal: 2 km. Paling pelan\, 
+ anggap ini warm up\n- Inti: 30 km. Santai di pace 6:25–7:00\n- Makan d
+ an minum: tiap 30–45 menit. Gel atau kurma\, dan air. Latihan untuk ha
+ ri lomba\nChecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run\, hari 2 32 km
@@ -2481,16 +2580,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-25@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270524T223000Z
 DTEND:20270525T001000Z
 SUMMARY:Marathon pace 11 km + ST A
 DESCRIPTION:Marathon pace: Latihan pace lomba: 3 × 2 km. Pace 5:35–5:4
- 0/km\nST A: kaki dan pinggul: Strength training ringan\, 2 set saja\n- G
- oblet squat\, 2 × 8\n- Bulgarian split squat\, 2 × 8 per kaki\n- Singl
- e-leg glute bridge\, 2 × 10 per kaki\n- Single-leg calf raise\, 2 × 12
-  per kaki\n- Plank\, 2 × 45 detik\nChecklist: https://sawall021204.gith
- ub.io/marathon/
+ 0/km\n- Warm up: 2\,5 km. Jog santai di pace 6:45–7:30\n- 3 × 2 km: 6
+  km. Rasakan ritme lomba di pace 5:35–5:40\n- Jeda jog: 0\,5 km. 2 men
+ it jog pelan di antara repetisi\n- Cooling down: 2 km. Jog pelan sampai 
+ napas normal\nST A: kaki dan pinggul: Strength training ringan\, 2 set s
+ aja\n- Goblet squat\, 2 × 8\n- Bulgarian split squat\, 2 × 8 per kaki\
+ n- Single-leg glute bridge\, 2 × 10 per kaki\n- Single-leg calf raise\,
+  2 × 12 per kaki\n- Plank\, 2 × 45 detik\nChecklist: https://sawall021
+ 204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Marathon pace 11 km + ST A
@@ -2504,7 +2606,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-26@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270525T223000Z
 DTEND:20270525T233500Z
 SUMMARY:Easy run 9 km
@@ -2523,7 +2625,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-27@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270526T223000Z
 DTEND:20270527T001000Z
 SUMMARY:Easy run 11 km + ST B
@@ -2546,7 +2648,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-28@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270527T223000Z
 DTEND:20270527T231000Z
 SUMMARY:Easy run 6 km
@@ -2565,7 +2667,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-29@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270528T223000Z
 DTEND:20270528T231000Z
 SUMMARY:Easy run 6 km
@@ -2584,12 +2686,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-30@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270529T223000Z
 DTEND:20270530T010500Z
 SUMMARY:Long run 22 km
 DESCRIPTION:Long run: Lari jauh santai\, sambil latihan makan dan minum. 
- Pace 6:25–7:00/km\nChecklist: https://sawall021204.github.io/marathon/
+ Pace 6:25–7:00/km\n- Awal: 2 km. Paling pelan\, anggap ini warm up\n- 
+ Inti: 20 km. Santai di pace 6:25–7:00\n- Makan dan minum: tiap 30–45
+  menit. Gel atau kurma\, dan air. Latihan untuk hari lomba\nChecklist: h
+ ttps://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run 22 km
@@ -2603,12 +2708,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-01@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270531T223000Z
 DTEND:20270531T233500Z
 SUMMARY:Marathon pace 9 km
 DESCRIPTION:Marathon pace: Latihan pace lomba: 3 × 2 km. Pace 5:35–5:4
- 0/km\nChecklist: https://sawall021204.github.io/marathon/
+ 0/km\n- Warm up: 1\,5 km. Jog santai di pace 6:45–7:30\n- 3 × 2 km: 6
+  km. Rasakan ritme lomba di pace 5:35–5:40\n- Jeda jog: 0\,5 km. 2 men
+ it jog pelan di antara repetisi\n- Cooling down: 1 km. Jog pelan sampai 
+ napas normal\nChecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Marathon pace 9 km
@@ -2622,7 +2730,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-02@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270601T223000Z
 DTEND:20270601T232000Z
 SUMMARY:Easy run 7 km
@@ -2641,7 +2749,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-03@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270602T223000Z
 DTEND:20270602T233500Z
 SUMMARY:Easy run 9 km
@@ -2660,7 +2768,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-04@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270603T223000Z
 DTEND:20270603T230500Z
 SUMMARY:Easy run 5 km
@@ -2679,7 +2787,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-05@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270604T223000Z
 DTEND:20270604T230500Z
 SUMMARY:Easy run 5 km
@@ -2698,12 +2806,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-06@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270605T223000Z
 DTEND:20270606T001000Z
 SUMMARY:Long run 14 km
-DESCRIPTION:Long run: Lari jauh santai. Pace 6:25–7:00/km\nChecklist: h
- ttps://sawall021204.github.io/marathon/
+DESCRIPTION:Long run: Lari jauh santai. Pace 6:25–7:00/km\n- Awal: 2 km
+ . Paling pelan\, anggap ini warm up\n- Inti: 12 km. Santai di pace 6:25
+ –7:00\nChecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Long run 14 km
@@ -2717,12 +2826,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-08@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270607T223000Z
 DTEND:20270607T232000Z
 SUMMARY:Marathon pace 7 km
 DESCRIPTION:Marathon pace: Latihan pace lomba: 3 × 1 km. Pace 5:35–5:4
- 0/km\nChecklist: https://sawall021204.github.io/marathon/
+ 0/km\n- Warm up: 2 km. Jog santai di pace 6:45–7:30\n- 3 × 1 km: 3 km
+ . Rasakan ritme lomba di pace 5:35–5:40\n- Jeda jog: 0\,5 km. 2 menit 
+ jog pelan di antara repetisi\n- Cooling down: 1\,5 km. Jog pelan sampai 
+ napas normal\nChecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Marathon pace 7 km
@@ -2736,7 +2848,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-09@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270608T223000Z
 DTEND:20270608T230500Z
 SUMMARY:Easy run 5 km
@@ -2755,7 +2867,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-10@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270609T223000Z
 DTEND:20270609T230500Z
 SUMMARY:Easy run 5 km
@@ -2774,7 +2886,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-12@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270611T223000Z
 DTEND:20270611T225000Z
 SUMMARY:Easy run 3 km
@@ -2793,13 +2905,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-13@marathon.sawall021204
-DTSTAMP:20261229T102853Z
+DTSTAMP:20261229T104326Z
 DTSTART:20270612T210000Z
 DTEND:20270613T015500Z
 SUMMARY:Race day: full marathon 42\,2 km
 DESCRIPTION:Race day: full marathon: 5 km pertama di 5:45–5:50\, lalu m
- asuk ke pace lomba. Pace 5:35–5:40/km\nChecklist: https://sawall021204
- .github.io/marathon/
+ asuk ke pace lomba. Pace 5:35–5:40/km\n- Awal: 5 km. Ditahan di pace 5
+ :45–5:50\n- Inti: 37\,2 km. Rata di pace 5:35–5:40\n- Makan dan minu
+ m: tiap 30–45 menit. Sama seperti yang sudah dilatih saat long run\nCh
+ ecklist: https://sawall021204.github.io/marathon/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Race day: full marathon 42\,2 km
