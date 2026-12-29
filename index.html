@@ -2,67 +2,83 @@
 <html lang="id"><head><meta charset="utf-8"><title>Checklist Latihan Maraton</title>
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1b110e);--ink:light-dark(#241512,#f8ece8);--dim:light-dark(#6d5a55,#bba39c);--line:light-dark(#eaddd9,#3d2923);--track:light-dark(#c23a22,#8f2917);--soft:light-dark(#fdf0ec,#2a1a15);--go:light-dark(#1746a2,#8db4ff);--tick:light-dark(#fff,#0f1c38)}
+:root{color-scheme:light dark;--bg:light-dark(#f2f3f5,#121215);--card:light-dark(#fff,#1d1d22);--ink:light-dark(#18181d,#f3f3f6);--dim:light-dark(#60616b,#a9aab5);--line:light-dark(#e3e4e9,#33343c);--go:light-dark(#2447e0,#93a8ff);--tick:light-dark(#fff,#10142b);--easy:light-dark(#2447e0,#93a8ff);--easyb:light-dark(#e8ecff,#252c4d);--fast:light-dark(#bf3110,#ff9d82);--fastb:light-dark(#ffe9e2,#4a251b);--long:light-dark(#6b2bbd,#cba6ff);--longb:light-dark(#f1e7ff,#38264f);--test:light-dark(#8a5200,#ffc873);--testb:light-dark(#fff0d6,#463413)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
-header,main{padding-inline:max(16px,calc(50vw - 360px))}
-header{background:var(--track);color:#fff;padding-block:24px 16px}
-h1,h2,h3,.km,.big{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0}
-h1{font-size:38px}
-header p{margin:6px 0 16px}
-.bars{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:3px;height:92px}
-.bars button{appearance:none;border:0;padding:0;background:none;cursor:pointer;display:flex;align-items:flex-end;border-bottom:4px solid transparent;padding-bottom:4px}
-.bars button[aria-current=true]{border-color:#fff}
-.bars i{display:block;width:100%;background:rgb(255 255 255/.36);border-radius:3px 3px 0 0;position:relative;overflow:hidden}
-.bars b{position:absolute;inset:auto 0 0;background:#fff}
-.cap{display:flex;justify-content:space-between;font-size:14px;margin-top:6px}
-main{padding-block:24px 56px}
-.top{display:flex;align-items:center;gap:8px}
-.top div{flex:1}h2{font-size:34px}
-.top p,.focus{margin:4px 0 0;color:var(--dim)}
-.focus{margin:12px 0 0;color:var(--ink)}
-.nav{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:22px;cursor:pointer}
-.nav:disabled{opacity:.3;cursor:default}
-#now{border:0;background:none;color:var(--go);font:600 16px Barlow,sans-serif;min-height:44px;padding:0;cursor:pointer;text-decoration:underline}
-#days{list-style:none;margin:16px 0 0;padding:0}
-#days li{border-top:1px solid var(--line)}
-#days li:last-child{border-bottom:1px solid var(--line)}
-#days li.today{background:var(--soft);margin-inline:-12px;padding-inline:12px}
-label.row,.row{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;min-height:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1120px;margin:auto;padding:20px 16px 56px}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.1;letter-spacing:-.02em}
+header{background:linear-gradient(135deg,#d93d17,#a81f0c);color:#fff;border-radius:28px;padding:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;align-items:center}
+h1{font-size:clamp(32px,4.4vw,50px);font-weight:800}
+#sum{margin-top:10px;font-size:17px}
+#today{margin-top:22px;background:rgb(0 0 0/.2);border-radius:18px;padding:14px 18px}
+#today small{display:block;font-size:14px}#today b{font-size:20px;font-weight:700}
+.track{position:relative}.track svg{display:block;width:100%;height:auto}
+.track div{position:absolute;inset:0;display:grid;place-content:center;text-align:center;line-height:1.15}
+#left{font-size:clamp(44px,6vw,68px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.track span{font-size:15px}
+.cols{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;margin-top:20px;align-items:start}
+.card{background:var(--card);border-radius:24px;padding:22px}
+.top{display:flex;align-items:center;gap:10px}.top div{flex:1}
+h2{font-size:28px;font-weight:800}.top p{color:var(--dim)}
+.nav{width:44px;height:44px;border-radius:50%;border:0;background:var(--bg);color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.nav:disabled{opacity:.35;cursor:default}
+.focus{margin-top:12px}
+#now{border:0;background:none;color:var(--go);font:600 16px Figtree,sans-serif;min-height:44px;padding:0;cursor:pointer}
+#days{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+#days li{border:1px solid var(--line);border-radius:18px;transition:background .15s}
+#days li:has(label.row):hover{background:var(--bg)}
+#days li.today{border:2px solid var(--go)}
+.row{display:grid;grid-template-columns:46px minmax(0,1fr) auto 34px;gap:14px;align-items:center;padding:14px 16px}
 label.row{cursor:pointer}
-.row input{appearance:none;width:32px;height:32px;margin:0;border:2px solid var(--dim);border-radius:9px;display:grid;place-items:center;cursor:pointer}
+.date{text-align:center;color:var(--dim);font-size:14px;line-height:1.2}.date b{display:block;font-size:23px;font-weight:700;color:var(--ink)}
+.row strong{font-size:17px;font-weight:700}
+.row small{display:block;font-size:14.5px;color:var(--dim);line-height:1.4;margin-top:2px}
+.km{font-size:17px;font-weight:700;white-space:nowrap;border-radius:99px;padding:5px 12px;background:var(--easyb);color:var(--easy)}
+.fast .km{background:var(--fastb);color:var(--fast)}.long .km{background:var(--longb);color:var(--long)}.test .km{background:var(--testb);color:var(--test)}
+.row input{appearance:none;width:32px;height:32px;margin:0;border:2px solid var(--dim);border-radius:50%;display:grid;place-items:center;cursor:pointer}
 .row input:checked{background:var(--go);border-color:var(--go)}
-.row input:checked::after{content:"";width:9px;height:16px;border:solid var(--tick);border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
+.row input:checked::after{content:"";width:8px;height:14px;border:solid var(--tick);border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
 .row input:disabled{opacity:.4;cursor:default}
-.row small{display:block;font-size:15px;color:var(--dim)}
-.row strong{font-weight:600}
-.done strong{text-decoration:line-through;text-decoration-thickness:1px;color:var(--dim)}
-.km{font-size:27px;font-weight:700;white-space:nowrap}.km span{font-size:16px;font-weight:600}
-.rest{color:var(--dim);min-height:0;padding:10px 0}
-.res{display:block;padding:0 0 14px 48px;font-size:15px;color:var(--dim)}
-.res input{display:block;width:100%;max-width:260px;height:44px;margin-top:4px;padding:0 12px;font:16px Barlow,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--dim);border-radius:8px}
+.done strong{color:var(--dim)}
+#days li.rest{border-style:dashed}.rest .row{padding-block:8px;color:var(--dim)}.rest .date b{font-size:18px;color:var(--dim)}
+.res{display:block;padding:0 16px 16px 76px;font-size:14.5px;color:var(--dim)}
+.res input{display:block;width:100%;max-width:240px;height:44px;margin-top:4px;padding:0 14px;font:16px Figtree,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--dim);border-radius:12px}
 #copy{min-height:48px;margin-top:24px;padding:0 20px;border:0;border-radius:10px;background:var(--go);color:var(--tick);font:600 17px Barlow,sans-serif;cursor:pointer}#cmsg{margin:8px 0 0;color:var(--dim);font-size:15px}
-#msg{min-height:24px;margin:12px 0 0;color:var(--dim);font-size:15px}
-h3{font-size:26px;margin:32px 0 4px}
-.pr{padding:12px 0;border-top:1px solid var(--line)}.pr p{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin:0}.pr .km{font-size:24px}.pr i{display:block;height:10px;margin-top:8px;border-radius:5px;background:var(--line);overflow:hidden}.pr i b{display:block;height:100%;background:var(--go)}
-details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+#msg{min-height:24px;margin-top:12px;color:var(--dim);font-size:14.5px}
+aside{display:grid;gap:20px}h3{font-size:20px;font-weight:700}
+.bars{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:3px;height:120px;margin-top:16px}
+.bars button{appearance:none;border:0;padding:0;background:none;cursor:pointer;display:flex;align-items:flex-end}
+.bars i{display:block;width:100%;background:light-dark(#d5dafa,#363c5e);border-radius:5px;position:relative;overflow:hidden}
+.bars button[aria-current=true] i{background:light-dark(#ffab95,#8a3a24)}
+.bars b{position:absolute;inset:auto 0 0;background:var(--go)}
+.cap{display:flex;justify-content:space-between;font-size:14px;color:var(--dim);margin-top:8px}
+.pr{padding:12px 0;border-bottom:1px solid var(--line)}.pr:last-child{border:0;padding-bottom:0}
+.pr p{display:flex;justify-content:space-between;gap:12px}.pr p>:last-child{font-weight:700;text-align:right}
+.pr i{display:block;height:8px;margin-top:8px;border-radius:9px;background:var(--line);overflow:hidden}.pr i b{display:block;height:100%;border-radius:9px;background:var(--go)}
+.guide{margin-top:20px}.guide h3{margin-bottom:8px}
+details{border-top:1px solid var(--line)}
 summary{padding:14px 0;font-weight:600;cursor:pointer;min-height:48px}
-details ul{margin:0 0 16px;padding-left:20px}details li{margin-bottom:8px}
-table{border-collapse:collapse;width:100%;margin-bottom:12px;font-size:16px}td,th{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line)}
+details ul{margin:0 0 16px;padding-left:20px;max-width:68ch}details li{margin-bottom:8px}
+table{border-collapse:collapse;width:100%;max-width:620px;margin-bottom:12px;font-size:15px}td,th{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line)}
+.guide>p{padding-top:12px;border-top:1px solid var(--line)}
 a{color:var(--go)}
-:focus-visible{outline:3px solid var(--go);outline-offset:2px}header :focus-visible{outline-color:#fff}
-</style></head><body>
-<header><h1>Menuju maraton 13 Juni</h1><p id="sum">Target sub 4 jam</p>
-<div class="bars" id="bars"></div><div class="cap"><span>Des</span><span>Volume tiap minggu, ketuk untuk membuka</span><span>Lomba</span></div></header>
-<main>
-<div class="top"><button class="nav" id="prev" aria-label="Minggu sebelumnya">‹</button><div><h2 id="wk"></h2><p id="when"></p></div><button class="nav" id="next" aria-label="Minggu berikutnya">›</button></div>
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+@media(max-width:760px){.wrap{padding:12px 12px 40px}header{grid-template-columns:minmax(0,1fr);padding:24px 20px;gap:20px;border-radius:24px}.cols{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:12px}aside{gap:12px}.guide{margin-top:12px}.card{padding:18px 14px;border-radius:20px}.row{grid-template-columns:38px minmax(0,1fr) auto 32px;gap:10px;padding:12px}.res{padding:0 12px 14px 60px}.km{font-size:15px;padding:4px 10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><div class="wrap">
+<header><div><h1>Menuju maraton 13&nbsp;Juni</h1><p id="sum">Target sub 4 jam</p><div id="today"></div></div>
+<div class="track"><svg viewBox="0 0 480 260" aria-hidden="true"><rect x="31" y="31" width="418" height="198" rx="99" fill="none" stroke="#000" stroke-opacity=".2" stroke-width="42"/><rect x="11" y="11" width="458" height="238" rx="119" fill="none" stroke="#fff" stroke-opacity="0.55" stroke-width="1.5"/><rect x="24" y="24" width="432" height="212" rx="106" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="1.5"/><rect x="38" y="38" width="404" height="184" rx="92" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="1.5"/><rect x="52" y="52" width="376" height="156" rx="78" fill="none" stroke="#fff" stroke-opacity="0.55" stroke-width="1.5"/><path id="lap" pathLength="100" d="M240 229H130A99 99 0 0 1 130 31H350A99 99 0 0 1 350 229H240" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 100"/><path d="M240 208v42" stroke="#fff" stroke-width="4"/></svg><div><span id="left"></span><span id="leftt">hari lagi</span></div></div></header>
+<main><div class="cols"><section class="card">
+<div class="top"><div><h2 id="wk"></h2><p id="when"></p></div><button class="nav" id="prev" aria-label="Minggu sebelumnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="nav" id="next" aria-label="Minggu berikutnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
 <p class="focus" id="focus"></p><button id="now" hidden>Kembali ke minggu ini</button>
-<ul id="days"></ul><p id="msg" role="status">Memuat centang…</p>
-<h3>Progres kamu</h3><div id="prog"></div>
-<h3>Panduan singkat</h3>
+<ul id="days"></ul><p id="msg" role="status">Memuat centang…</p></section>
+<aside><section class="card"><h3>Volume tiap minggu</h3><div class="bars" id="bars"></div><div class="cap"><span>Des</span><span>Ketuk untuk membuka</span><span>Lomba</span></div></section>
+<section class="card"><h3>Progres kamu</h3><div id="prog"></div></section></aside></div>
+<section class="card guide"><h3>Panduan singkat</h3>
 <details><summary>Seberapa cepat saya harus lari?</summary>
 <table><tr><th>Jenis lari</th><th>Minggu 1–10</th><th>Minggu 11–22</th></tr><tr><td>Santai, long run</td><td>6:45–7:30</td><td>6:25–7:00</td></tr><tr><td>Tempo</td><td>5:45–5:55</td><td>5:20–5:30</td></tr><tr><td>Repetisi 1 km</td><td>–</td><td>5:05–5:15</td></tr><tr><td>Pace maraton</td><td>–</td><td>5:35–5:40</td></tr></table>
 <ul><li>Angka dalam menit per km. Pace disesuaikan setelah tes 31 Januari.</li><li>Saat santai, kamu harus masih bisa mengobrol dalam kalimat utuh.</li><li>Jarak Selasa sudah termasuk pemanasan dan pendinginan.</li></ul></details>
@@ -70,7 +86,7 @@ a{color:var(--go)}
 <details><summary>Kalau malas, terlewat, puasa, atau nyeri?</summary><ul><li>Malas: potong lari Jumat dulu, lalu Rabu. Pertahankan long run.</li><li>Terlewat: jangan digabung ke hari lain. Lanjutkan jadwal berikutnya.</li><li>Puasa: lari setelah berbuka, ganti sesi Selasa dengan lari santai bila lemas, dan boleh turunkan jarak 20–30%.</li><li>Long run: berhenti di 3,5 jam walaupun jaraknya belum tercapai.</li><li>Nyeri yang mengubah cara larimu: berhenti, dan periksakan kalau tidak membaik setelah beberapa hari.</li><li>Nyeri dada, pingsan, atau sesak yang tidak wajar: berhenti dan segera cari pertolongan medis.</li></ul></details>
 <details><summary>Apa setelah maraton?</summary><ul><li>14 Juni–11 Juli: pemulihan, minggu pertama tanpa lari.</li><li>Juli–Agustus: kembali ke 60–70 km per minggu, ditambah tanjakan.</li><li>September sampai lomba: persiapan 50K pertama, paling cepat Oktober–Desember 2027.</li></ul></details>
 <button id="copy" type="button">Salin progres</button><p id="cmsg" role="status">Tempel ke chat coach supaya jadwalmu bisa disesuaikan.</p>
-</main>
+</section></main></div>
 <script>{
 const $=i=>document.getElementById(i),D=['Senin','Selasa','Rabu','Kamis','Jumat','Sabtu','Minggu'],M=['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
 // Jarak Sel, Rab, Kam, Jum, Sab, Min untuk minggu 1-23; 0 = istirahat
@@ -96,25 +112,30 @@ W.forEach((w,i)=>{w.days.forEach(x=>{x.date=day(i,x.d);x.id=key(x.date)});w.runs
 const today=()=>key(new Date()),cur=()=>{const t=today();const i=W.findIndex(w=>t<=w.days.at(-1).id);return i<0?23:i};
 let log={},col=null,ready=false,at=cur(),busy={};
 const all=W.flatMap(w=>w.runs),on=x=>!!log[x.id]?.done;
-$('bars').innerHTML=W.map((w,i)=>`<button data-i="${i}" aria-label="${i?'Minggu '+i:'Pemanasan'}"><i style="height:${Math.max(16,w.km/89*100)}%"><b></b></i></button>`).join('');
+$('bars').innerHTML=W.map((w,i)=>`<button data-i="${i}" aria-label="${i?'Minggu '+i:'Pemanasan'}, ${num(w.km)} km"><i style="height:${Math.max(16,w.km/89*100)}%"><b></b></i></button>`).join('');
+const kind=x=>/Tes|Full/.test(x.t)?'test':/cepat/.test(x.t)?'fast':/Long/.test(x.t)?'long':'easy',round=x=>Math.round(x*10)/10;
 function paint(){ // perbarui centang tanpa membangun ulang daftar
- const n=all.filter(on).length,km=Math.round(all.reduce((a,x)=>a+(on(x)?x.k||0:0),0)*10)/10,d=new Date(),left=Math.round((new Date(2027,5,13)-new Date(d.getFullYear(),d.getMonth(),d.getDate()))/864e5);
- $('sum').textContent=(left>0?left+' hari lagi. ':left==0?'Hari ini lomba. ':'')+'Target sub 4 jam. '+(ready?n+' dari '+all.length+' latihan selesai'+'.':'');
- const wd=W[at].runs.reduce((a,x)=>a+(on(x)?x.k||0:0),0),tot=Math.round(all.reduce((a,x)=>a+(x.k||0),0)),far=Math.max(21,...all.filter(x=>on(x)&&x.k<=32).map(x=>x.k)),pc=(a,b)=>Math.min(100,a/b*100);
- const row=(t,v,p)=>`<div class="pr"><p><span>${t}</span><span class="km">${v}</span></p>${p==null?'':`<i><b style="width:${p}%"></b></i>`}</div>`;
- $('prog').innerHTML=!ready?'':row('Jarak total sampai lomba',num(km)+' / '+tot+' <span>km</span>',pc(km,tot))+row(at?'Jarak Minggu '+at:'Jarak minggu pemanasan',num(Math.round(wd*10)/10)+' / '+num(W[at].km)+' <span>km</span>',pc(wd,W[at].km))+row('Lari terjauh, menuju 32 km',num(far)+' <span>km</span>',pc(far,32))+['Tes 10K, 31 Januari','Tes 10K, 4 April','Tes half marathon, 25 April','Full marathon, 13 Juni'].map((t,i)=>row(t,`<span id="h${i}"></span>`)).join('');
- if(ready)['2027-01-31','2027-04-04','2027-04-25','2027-06-13'].forEach((d,i)=>$('h'+i).textContent=log[d]?.result||['Titik awal','Target 53:00','Target 1:55:00','Target di bawah 4:00:00'][i]);
+ const n=all.filter(on).length,km=round(all.reduce((a,x)=>a+(on(x)?x.k||0:0),0)),tot=Math.round(all.reduce((a,x)=>a+(x.k||0),0)),d=new Date(),left=Math.round((new Date(2027,5,13)-new Date(d.getFullYear(),d.getMonth(),d.getDate()))/864e5),pc=(a,b)=>Math.min(100,a/b*100);
+ $('left').textContent=left>0?left:left==0?'Hari ini':'Selesai';$('leftt').textContent=left>0?'hari lagi':left==0?'hari lomba':'13 Juni 2027';
+ $('sum').textContent='Target sub 4 jam'+(ready?', '+n+' dari '+all.length+' latihan selesai':'');
+ $('lap').setAttribute('stroke-dasharray',pc(km,tot)+' 100');
+ const t=today(),nx=all.find(x=>x.id>=t&&!on(x)),tn=nx&&nx.id==t;
+ $('today').innerHTML=nx&&ready?`<small>${tn?'Hari ini':'Latihan berikutnya, '+D[(nx.date.getDay()+6)%7]+' '+nice(nx.date)}</small><b>${nx.t}${nx.k?', '+num(nx.k)+' km':''}</b>`:'<small>Lomba</small><b>Full marathon, 13 Juni 2027</b>';
  [...$('bars').children].forEach((b,i)=>{b.setAttribute('aria-current',i==at);b.querySelector('b').style.height=W[i].runs.filter(on).length/W[i].runs.length*100+'%'});
  W[at].runs.forEach(x=>{const c=$('c'+x.id),r=$('r'+x.id);if(!c)return;c.checked=on(x);c.disabled=!ready;c.closest('li').classList.toggle('done',on(x));if(r){r.disabled=!ready;if(document.activeElement!=r)r.value=log[x.id]?.result||''}});
+ const wd=round(W[at].runs.reduce((a,x)=>a+(on(x)?x.k||0:0),0)),far=Math.max(21,...all.filter(x=>on(x)&&x.k<=32).map(x=>x.k));
+ const row=(t,v,p,i)=>`<div class="pr"><p><span>${t}</span><span${i==null?'':` id="h${i}"`}>${v}</span></p>${p==null?'':`<i><b style="width:${p}%"></b></i>`}</div>`,ids=['2027-01-31','2027-04-04','2027-04-25','2027-06-13'];
+ $('prog').innerHTML=!ready?'':row('Jarak total',num(km)+' / '+tot+' km',pc(km,tot))+row(at?'Minggu '+at:'Minggu pemanasan',num(wd)+' / '+num(W[at].km)+' km',pc(wd,W[at].km))+row('Lari terjauh, menuju 32 km',num(far)+' km',pc(far,32))+['Tes 10K, 31 Januari','Tes 10K, 4 April','Tes half marathon, 25 April','Full marathon, 13 Juni'].map((t,i)=>row(t,'',null,i)).join('');
+ if(ready)ids.forEach((d,i)=>$('h'+i).textContent=log[d]?.result||['Titik awal','Target 53:00','Target 1:55:00','Di bawah 4:00:00'][i]);
 }
 function show(){const w=W[at],n=w.n,t=today();
  $('wk').textContent=n?'Minggu '+n+' dari 23':'Minggu pemanasan';
- $('when').textContent=nice(w.days[0].date)+' – '+nice(w.days.at(-1).date)+(n?', '+num(w.km)+' km':'');
+ $('when').textContent=nice(w.days[0].date)+' – '+nice(w.days.at(-1).date)+', '+num(w.km)+' km';
  $('focus').textContent=!n?'Kembali berlari pelan-pelan setelah jeda. Tidak ada sesi keras.':R.includes(n)?'Minggu pemulihan. Jarak sengaja turun supaya tubuh menguat.':G.includes(n)?'Long run ganda. Latihan lari dengan kaki lelah, bekal untuk ultra.':phase(n);
  $('prev').disabled=!at;$('next').disabled=at==23;$('now').hidden=at==cur();
- $('days').innerHTML=w.days.map(x=>{const h=x.id==t,wd=D[x.d]+', '+nice(x.date)+(h?' (hari ini)':'');
- return x.rest?`<li class="${h?'today':''}"><div class="row rest"><span></span><span>${wd}: ${x.s||'istirahat'}</span></div></li>`:
- `<li class="${h?'today':''}"><label class="row" for="c${x.id}"><input type="checkbox" id="c${x.id}" data-id="${x.id}"><span><small>${wd}</small><strong>${x.t}</strong><small>${x.s}</small></span>${x.k?`<span class="km">${num(x.k)} <span>km</span></span>`:''}</label>${x.r?`<label class="res" for="r${x.id}">Hasil waktu<input id="r${x.id}" data-res="${x.id}" maxlength="40" placeholder="mis. 54:30" autocomplete="off"></label>`:''}</li>`}).join('');paint()}
+ $('days').innerHTML=w.days.map(x=>{const h=x.id==t?' today':'',dt=`<span class="date">${D[x.d].slice(0,3)}<b>${x.date.getDate()}</b></span>`,s=x.s||'istirahat';
+ return x.rest?`<li class="rest${h}"><div class="row">${dt}<span>${s[0].toUpperCase()+s.slice(1)}</span></div></li>`:
+ `<li class="${kind(x)}${h}"><label class="row" for="c${x.id}">${dt}<span><strong>${x.t}</strong><small>${h?'Hari ini. ':''}${x.s}</small></span>${x.k?`<span class="km">${num(x.k)} km</span>`:'<span></span>'}<input type="checkbox" id="c${x.id}" data-id="${x.id}"></label>${x.r?`<label class="res" for="r${x.id}">Hasil waktu<input id="r${x.id}" data-res="${x.id}" maxlength="40" placeholder="mis. 54:30" autocomplete="off"></label>`:''}</li>`}).join('');paint()}
 const go=i=>{document.activeElement?.blur?.();at=Math.max(0,Math.min(23,i));show()};
 const say=s=>$('msg').textContent=s;
 async function save(id,patch){const old=log[id]||{};log={...log,[id]:{...old,...patch}};paint();
