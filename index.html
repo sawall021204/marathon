@@ -89,7 +89,7 @@ a{color:var(--go)}
 <details><summary>Seberapa cepat saya harus lari?</summary>
 <table><tr><th>Jenis lari</th><th>Minggu 1–10</th><th>Minggu 11–22</th></tr><tr><td>Easy run, long run</td><td>6:45–7:30</td><td>6:25–7:00</td></tr><tr><td>Tempo run</td><td>5:45–5:55</td><td>5:20–5:30</td></tr><tr><td>Interval 1 km</td><td>–</td><td>5:05–5:15</td></tr><tr><td>Marathon pace</td><td>–</td><td>5:35–5:40</td></tr></table>
 <ul><li>Angka dalam menit per km. Pace disesuaikan setelah tes 31 Januari.</li><li>Strides adalah lari cepat ringan sekitar 20 detik, bukan sprint penuh.</li><li>Jarak interval dan tempo run sudah termasuk pemanasan dan pendinginan.</li></ul></details>
-<details><summary>Apa penentu target sub 4?</summary><ul><li>31 Januari, tes 10K: menentukan pace latihan awal.</li><li>4 April, tes 10K: target 53 menit atau lebih cepat.</li><li>25 April, tes half marathon: 1:55 atau lebih cepat berarti lanjut ke sub 4. Hasil 1:55–2:00 berarti target 4:00–4:10. Di atas 2:00, target sekitar 4:10 atau lebih.</li></ul></details>
+<details><summary>Apa penentu target sub 4?</summary><ul><li>31 Januari, tes 10K: menentukan pace latihan awal.</li><li>4 April, tes 10K: target sub 50, minimal 53 menit.</li><li>25 April, tes half marathon: target sub 1:50. Hasil 1:55 atau lebih cepat berarti lanjut ke sub 4. Hasil 1:55–2:00 berarti target 4:00–4:10. Di atas 2:00, target sekitar 4:10 atau lebih.</li></ul></details>
 <details><summary>Bagaimana cara melakukan ST?</summary><ul><li>Lakukan setelah lari, di hari yang sama. Hari Rabu dan Jumat tetap ringan, jadi kaki segar untuk long run.</li><li>Istirahat 60–90 detik antar set. Berhenti saat masih sanggup 2–3 repetisi lagi.</li><li>Minggu 1–8 tanpa beban. Mulai Minggu 9, tambah beban sedikit demi sedikit asalkan gerakan tetap rapi.</li><li>Kalau malas, cukup kerjakan calf raise, squat, dan plank.</li><li>Nyeri tajam di sendi berarti hentikan gerakan itu. Pegal otot ringan masih wajar.</li></ul></details>
 <details><summary>Kenapa delapan minggu pertama semuanya santai?</summary><ul><li>Ini fase aerobic base. Lari santai yang konsisten membangun endurance, dan memberi waktu bagi tendon dan tulang untuk kembali terbiasa setelah jeda.</li><li>Strides hanya 4 × 20 detik, supaya langkah tetap lincah tanpa membuat lelah.</li><li>Satu-satunya usaha keras adalah tes 10K pada 31 Januari, untuk menentukan pace latihan.</li></ul></details>
 <details><summary>Kalau malas, terlewat, puasa, atau nyeri?</summary><ul><li>Malas: potong easy run Jumat dulu, lalu Rabu. Pertahankan long run.</li><li>Terlewat: jangan digabung ke hari lain. Lanjutkan jadwal berikutnya.</li><li>Puasa: lari setelah berbuka, ganti interval atau tempo run dengan easy run bila lemas, dan boleh turunkan jarak 20–30%.</li><li>Long run: berhenti di 3,5 jam walaupun jaraknya belum tercapai.</li><li>Nyeri yang mengubah cara larimu: berhenti, dan periksakan kalau tidak membaik setelah beberapa hari.</li><li>Nyeri dada, pingsan, atau sesak yang tidak wajar: berhenti dan segera cari pertolongan medis.</li></ul></details>
@@ -120,8 +120,8 @@ if(o.c=='interval'){m=+q[0];return isi(o,m+' × 1 km',m,(m-1)*2.5/7.5,'2–3 men
 if(o.t=='Marathon pace'){m=/(\d) × (\d)/.exec(q);return isi(o,m[0]+' km',m[1]*m[2],(m[1]-1)*2/7.5,'2 menit jog pelan di antara repetisi','Rasakan ritme lomba')}
 if(/strides/.test(o.t))return[['Easy run',o.k-1,'Santai di pace '+o.p],['4 × 20 detik strides',1,'Cepat tapi ringan, jeda 60–90 detik jog. Jaraknya sudah termasuk jeda']];
 if(o.c=='long'){const mp=/(\d+) km terakhir/.exec(o.s),x=mp?+mp[1]:0;return[['Awal',2,'Paling pelan, anggap ini warm up'],['Inti',o.k-2-x,'Santai di pace '+o.p],...(x?[['Pace maraton',x,'Di pace 5:35–5:40, saat kaki sudah lelah']]:[]),...(o.k>=18?[['Makan dan minum','tiap 30–45 menit','Gel atau kurma, dan air. Latihan untuk hari lomba']]:[])]}
-if(o.t=='Tes 10K'){const w=(o.k-10)/2;return[['Warm up',w,'Jog santai, lalu 3 × 20 detik strides'],['Tes 10K',10,o.p?'Rata di pace '+o.p:'2 km pertama ditahan, lalu secepat yang bisa dijaga rata'],['Cooling down',w,'Jog pelan sampai napas normal']]}
-if(o.t=='Tes half marathon')return[['Warm up','10 menit','Jog santai, di luar jarak 21,1 km'],['Awal',3,'Ditahan di pace 5:30–5:35'],['Inti',18.1,'Rata di pace 5:25–5:27']];
+if(o.t=='Tes 10K'){const w=(o.k-10)/2;return[['Warm up',w,'Jog santai, lalu 3 × 20 detik strides'],['Tes 10K',10,o.p?'Sub 50: rata di 4:58–5:00. Sub 53: rata di 5:15–5:18':'2 km pertama ditahan, lalu secepat yang bisa dijaga rata'],['Cooling down',w,'Jog pelan sampai napas normal']]}
+if(o.t=='Tes half marathon')return[['Warm up','10 menit','Jog santai, di luar jarak 21,1 km'],['Awal',3,'Ditahan 5–10 detik per km lebih pelan dari pace inti'],['Inti',18.1,'Sub 1:50: rata di 5:10–5:12. Sub 1:55: rata di 5:25–5:27']];
 if(/^Race/.test(o.t))return[['Awal',5,'Ditahan di pace 5:45–5:50'],['Inti',37.2,'Rata di pace 5:35–5:40'],['Makan dan minum','tiap 30–45 menit','Sama seperti yang sudah dilatih saat long run']]};
 const EZ=n=>n<11?'6:45–7:30':'6:25–7:00';
 const W=[{n:0,days:[{d:1,c:'easy',t:'Easy run',s:'Lari santai, 60 menit di pace 6:44/km',k:8.9},{d:2,c:'easy',t:'Easy run',s:'Lari santai, masih bisa mengobrol',k:5,p:EZ(0)},{d:3,c:'easy',t:'Easy run',s:'Lari santai, masih bisa mengobrol',k:7,p:EZ(0)},{d:4,c:'easy',t:'Easy run',s:'Lari santai, masih bisa mengobrol',k:8,p:EZ(0)},{d:5,rest:1,s:'istirahat'},{d:6,rest:1,s:'istirahat'}]}];
@@ -137,8 +137,8 @@ if(j==0){
 else if(j==2&&n<23)o.s='Lari santai, sedikit lebih jauh';
 else if(j==4){if(g)o.c='long',o.t='Long run, hari 1',o.s='Lari jauh santai, besok long run lagi';else o.s=n==23?'Lari santai, lalu siapkan perlengkapan':'Lari santai, simpan tenaga untuk besok'}
 else if(j==5){if(n==23)Object.assign(o,{c:'race',t:'Race day: full marathon',s:'5 km pertama di 5:45–5:50, lalu masuk ke pace lomba',p:'5:35–5:40',r:1});
- else if(n==4||n==13)Object.assign(o,{c:'race',t:'Tes 10K',s:n==4?'Lari 10 km secepat yang bisa dijaga rata. Lewati kalau ada nyeri':'Target 53 menit atau lebih cepat',p:n==13?'5:18':'',r:1});
- else if(n==16)Object.assign(o,{c:'race',t:'Tes half marathon',s:'Target 1:55 atau lebih cepat',p:'5:27',r:1});
+ else if(n==4||n==13)Object.assign(o,{c:'race',t:'Tes 10K',s:n==4?'Lari 10 km secepat yang bisa dijaga rata. Lewati kalau ada nyeri':'Target sub 50. Minimal 53 menit supaya tetap di jalur sub 4',p:n==13?'4:58–5:18':'',r:1});
+ else if(n==16)Object.assign(o,{c:'race',t:'Tes half marathon',s:'Target sub 1:50. Minimal 1:55 supaya tetap di jalur sub 4',p:'5:10–5:27',r:1});
  else Object.assign(o,{c:'long',t:g?'Long run, hari 2':'Long run',s:L[n]?'Lari jauh, '+L[n]+' (5:35–5:40)':g?'Lari jauh santai. Potong ke 16–18 km kalau kaki sangat berat':'Lari jauh santai'+(x>=20?', sambil latihan makan dan minum':'')})}
 o.b=rinci(o,q||'',n);days.push(o);
 if(n<22&&(j==0||j==2&&![4,13,16].includes(n)))days.push(ST(n,j))});
@@ -161,7 +161,7 @@ function paint(){ // perbarui centang tanpa membangun ulang daftar
  const wd=round(W[at].runs.reduce((a,x)=>a+(on(x)?x.k||0:0),0)),far=Math.max(21,...all.filter(x=>on(x)&&x.k<=32).map(x=>x.k));
  const row=(t,v,p,i)=>`<div class="pr"><p><span>${t}</span><span${i==null?'':` id="h${i}"`}>${v}</span></p>${p==null?'':`<i><b style="width:${p}%"></b></i>`}</div>`,ids=['2027-01-31','2027-04-04','2027-04-25','2027-06-13'];
  $('prog').innerHTML=!ready?'':row('Jarak total',num(km)+' / '+tot+' km',pc(km,tot))+row(at?'Minggu '+at:'Minggu pemanasan',num(wd)+' / '+num(W[at].km)+' km',pc(wd,W[at].km))+row('Lari terjauh, menuju 32 km',num(far)+' km',pc(far,32))+['Tes 10K, 31 Januari','Tes 10K, 4 April','Tes half marathon, 25 April','Full marathon, 13 Juni'].map((t,i)=>row(t,'',null,i)).join('');
- if(ready)ids.forEach((d,i)=>$('h'+i).textContent=log[d]?.result||['Titik awal','Target 53:00','Target 1:55:00','Di bawah 4:00:00'][i]);
+ if(ready)ids.forEach((d,i)=>$('h'+i).textContent=log[d]?.result||['Titik awal','Target sub 50:00','Target sub 1:50:00','Di bawah 4:00:00'][i]);
 }
 function show(){const w=W[at],n=w.n,t=today();
  $('wk').textContent=n?'Minggu '+n+' dari 23':'Minggu pemanasan';
@@ -192,7 +192,7 @@ say('Centang tersimpan otomatis di perangkat ini.');paint();
 $('copy').onclick=async()=>{const t='Progres latihan:\n'+all.filter(x=>on(x)||log[x.id]?.result).map(x=>x.id+' '+x.t+(x.k?' '+num(x.k)+' km':'')+(on(x)?' selesai':'')+(log[x.id]?.result?', hasil '+log[x.id].result:'')).join('\n');
  try{await navigator.clipboard.writeText(t);$('cmsg').textContent='Tersalin. Tempel ke chat coach.'}catch(e){$('cmsg').textContent=t}};
 // Link tetap satu: kalau ada versi baru, muat ulang sendiri
-const V='20261229104325';if(location.search)history.replaceState(null,'',location.pathname+location.hash);
+const V='20261229113407';if(location.search)history.replaceState(null,'',location.pathname+location.hash);
 const fresh=async()=>{try{const r=await fetch('version.txt?'+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();
  if(!/^\d{14}$/.test(v)||v<=V||sessionStorage.getItem('muat')===v)return;sessionStorage.setItem('muat',v);await fetch(location.pathname,{cache:'reload'});location.reload()}catch(e){}};
 fresh();document.addEventListener('visibilitychange',()=>document.hidden||fresh());
