@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f3f4f6,#0e1118);--card:light-dark(#fcfcfd,#191d27);--ink:light-dark(#12151d,#f8fafc);--dim:light-dark(#525a69,#aab3c2);--line:light-dark(#dfe2e8,#2d3341);--brand:#1d4ed8;--onb:#fff;--deep:#0b1f5e;--go:light-dark(#1d4ed8,#7fabff);--tick:light-dark(#fff,#0b1533);--now:light-dark(#8dbdff,#3f5f9f);
+:root{color-scheme:light dark;--bg:light-dark(#f3f4f6,#0e1118);--card:light-dark(#fcfcfd,#191d27);--ink:light-dark(#12151d,#f8fafc);--dim:light-dark(#525a69,#aab3c2);--line:light-dark(#dfe2e8,#2d3341);--brand:#14285f;--onb:#fff;--deep:#0a163b;--go:light-dark(#1b3582,#7fabff);--tick:light-dark(#fff,#0b1533);--now:light-dark(#9fb3e3,#3f5f9f);
 --easy:light-dark(#04724f,#4ade9f);--interval:light-dark(#b3261e,#ff9a8f);--tempo:light-dark(#a84300,#ffa35c);--long:light-dark(#4338ca,#a5a8ff);--st:light-dark(#0b6382,#67d3f5);--race:light-dark(#8a1a62,#f79bd3);--rest:var(--dim)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -77,7 +77,7 @@ a{color:var(--go)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <header><div class="in"><div><h1>Road to Virgin FM JAKIM&nbsp;2027</h1><p id="sum">13 Juni 2027, target sub 4 jam</p><div id="today"></div></div>
-<div class="track"><svg viewBox="0 0 480 260" aria-hidden="true"><rect x="31" y="31" width="418" height="198" rx="99" stroke="#081a52" stroke-opacity=".38" stroke-width="42"/><rect x="11" y="11" width="458" height="238" rx="119" stroke="#fff" stroke-opacity="0.8" stroke-width="1.500"/><rect x="24" y="24" width="432" height="212" rx="106" stroke="#fff" stroke-opacity="0.4" stroke-width="1.500"/><rect x="38" y="38" width="404" height="184" rx="92" stroke="#fff" stroke-opacity="0.4" stroke-width="1.500"/><rect x="52" y="52" width="376" height="156" rx="78" stroke="#fff" stroke-opacity="0.8" stroke-width="1.500"/><path id="lap" pathLength="100" d="M240 229H130A99 99 0 0 1 130 31H350A99 99 0 0 1 350 229H240" stroke="#fff" stroke-width="13" stroke-dasharray="0 100"/><path d="M240 208v42" stroke="#ffd43b" stroke-width="5"/></svg><div><span id="left"></span><span id="leftt">hari lagi</span></div></div></div></header>
+<div class="track"><svg viewBox="0 0 480 260" aria-hidden="true"><rect x="31" y="31" width="418" height="198" rx="99" stroke="#060e29" stroke-opacity=".55" stroke-width="42"/><rect x="11" y="11" width="458" height="238" rx="119" stroke="#fff" stroke-opacity="0.8" stroke-width="1.500"/><rect x="24" y="24" width="432" height="212" rx="106" stroke="#fff" stroke-opacity="0.4" stroke-width="1.500"/><rect x="38" y="38" width="404" height="184" rx="92" stroke="#fff" stroke-opacity="0.4" stroke-width="1.500"/><rect x="52" y="52" width="376" height="156" rx="78" stroke="#fff" stroke-opacity="0.8" stroke-width="1.500"/><path id="lap" pathLength="100" d="M240 229H130A99 99 0 0 1 130 31H350A99 99 0 0 1 350 229H240" stroke="#fff" stroke-width="13" stroke-dasharray="0 100"/><path d="M240 208v42" stroke="#ffd43b" stroke-width="5"/></svg><div><span id="left"></span><span id="leftt">hari lagi</span></div></div></div></header>
 <main class="in"><div class="cols"><section class="card">
 <div class="top"><div><h2 id="wk"></h2><p id="when"></p></div><button class="nav" id="prev" aria-label="Minggu sebelumnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="nav" id="next" aria-label="Minggu berikutnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
 <p class="focus" id="focus"></p><button id="now" hidden>Kembali ke minggu ini</button>
@@ -179,7 +179,7 @@ say('Centang tersimpan otomatis di perangkat ini.');paint();
 $('copy').onclick=async()=>{const t='Progres latihan:\n'+all.filter(x=>on(x)||log[x.id]?.result).map(x=>x.id+' '+x.t+(x.k?' '+num(x.k)+' km':'')+(on(x)?' selesai':'')+(log[x.id]?.result?', hasil '+log[x.id].result:'')).join('\n');
  try{await navigator.clipboard.writeText(t);$('cmsg').textContent='Tersalin. Tempel ke chat coach.'}catch(e){$('cmsg').textContent=t}};
 // Link tetap satu: kalau ada versi baru, muat ulang sendiri
-const V='20261229102852';if(location.search)history.replaceState(null,'',location.pathname+location.hash);
+const V='20261229103001';if(location.search)history.replaceState(null,'',location.pathname+location.hash);
 const fresh=async()=>{try{const r=await fetch('version.txt?'+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=(await r.text()).trim();
  if(!/^\d{14}$/.test(v)||v<=V||sessionStorage.getItem('muat')===v)return;sessionStorage.setItem('muat',v);await fetch(location.pathname,{cache:'reload'});location.reload()}catch(e){}};
 fresh();document.addEventListener('visibilitychange',()=>document.hidden||fresh());
